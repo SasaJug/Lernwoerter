@@ -1,0 +1,514 @@
+{
+  "quiz": [
+    {
+      "word_id": "misc_001",
+      "type": "select",
+      "sentence_display": "Ich sitze im Auto ___.",
+      "correct_answer": "hinten"
+    },
+    {
+      "word_id": "misc_001",
+      "type": "fill_blank",
+      "sentence_display": "Wer sitzt in der letzten Reihe h____n?",
+      "correct_answer": "hinten"
+    },
+    {
+      "word_id": "misc_001",
+      "type": "dictation",
+      "correct_answer": "hinten"
+    },
+    {
+      "word_id": "misc_002",
+      "type": "select",
+      "sentence_display": "Mama sitzt im Auto ___.",
+      "correct_answer": "vorne"
+    },
+    {
+      "word_id": "misc_002",
+      "type": "fill_blank",
+      "sentence_display": "Ganz v____e steht die Lehrerin.",
+      "correct_answer": "vorne"
+    },
+    {
+      "word_id": "misc_002",
+      "type": "dictation",
+      "correct_answer": "vorne"
+    },
+    {
+      "word_id": "misc_003",
+      "type": "select",
+      "sentence_display": "Der Regenbogen ist sehr ___.",
+      "correct_answer": "bunt"
+    },
+    {
+      "word_id": "misc_003",
+      "type": "fill_blank",
+      "sentence_display": "Ich male ein b__t gemaltes Bild.",
+      "correct_answer": "bunt"
+    },
+    {
+      "word_id": "misc_003",
+      "type": "dictation",
+      "correct_answer": "bunt"
+    },
+    {
+      "word_id": "misc_004",
+      "type": "select",
+      "sentence_display": "Das Brot vom Bäcker ist noch ___.",
+      "correct_answer": "frisch"
+    },
+    {
+      "word_id": "misc_004",
+      "type": "fill_blank",
+      "sentence_display": "Im Obstkorb liegen f____h gepflückte Äpfel.",
+      "correct_answer": "frisch"
+    },
+    {
+      "word_id": "misc_004",
+      "type": "dictation",
+      "correct_answer": "frisch"
+    },
+    {
+      "word_id": "misc_005",
+      "type": "select",
+      "sentence_display": "Ich esse ___ Nudeln mit Tomatensoße.",
+      "correct_answer": "am liebsten"
+    },
+    {
+      "word_id": "misc_005",
+      "type": "fill_blank",
+      "sentence_display": "A_ l______n spiele ich im Garten.",
+      "correct_answer": "am liebsten"
+    },
+    {
+      "word_id": "misc_005",
+      "type": "dictation",
+      "correct_answer": "am liebsten"
+    },
+    {
+      "word_id": "misc_006",
+      "type": "select",
+      "sentence_display": "Das hast du wirklich ___ gemacht!",
+      "correct_answer": "gut"
+    },
+    {
+      "word_id": "misc_006",
+      "type": "fill_blank",
+      "sentence_display": "Mir geht es heute sehr g_t.",
+      "correct_answer": "gut"
+    },
+    {
+      "word_id": "misc_006",
+      "type": "dictation",
+      "correct_answer": "gut"
+    },
+    {
+      "word_id": "misc_007",
+      "type": "select",
+      "sentence_display": "Heute geht es mir schon ___ als gestern.",
+      "correct_answer": "besser"
+    },
+    {
+      "word_id": "misc_007",
+      "type": "fill_blank",
+      "sentence_display": "Ich kann das jetzt schon b____r.",
+      "correct_answer": "besser"
+    },
+    {
+      "word_id": "misc_007",
+      "type": "dictation",
+      "correct_answer": "besser"
+    },
+    {
+      "word_id": "misc_008",
+      "type": "select",
+      "sentence_display": "Dieses Eis schmeckt ___ lecker.",
+      "correct_answer": "besonders"
+    },
+    {
+      "word_id": "misc_008",
+      "type": "fill_blank",
+      "sentence_display": "Heute ist ein b_______s schöner Tag.",
+      "correct_answer": "besonders"
+    },
+    {
+      "word_id": "misc_008",
+      "type": "dictation",
+      "correct_answer": "besonders"
+    },
+    {
+      "word_id": "misc_009",
+      "type": "select",
+      "sentence_display": "Die kleine Ameise ist sehr ___.",
+      "correct_answer": "fleißig"
+    },
+    {
+      "word_id": "misc_009",
+      "type": "fill_blank",
+      "sentence_display": "Du hast f______g gelernt.",
+      "correct_answer": "fleißig"
+    },
+    {
+      "word_id": "misc_009",
+      "type": "dictation",
+      "correct_answer": "fleißig"
+    },
+    {
+      "word_id": "misc_010",
+      "type": "select",
+      "sentence_display": "Die Blume ist wirklich ___.",
+      "correct_answer": "schön"
+    },
+    {
+      "word_id": "misc_010",
+      "type": "fill_blank",
+      "sentence_display": "Ich wünsche dir einen s____n Tag.",
+      "correct_answer": "schön"
+    },
+    {
+      "word_id": "misc_010",
+      "type": "dictation",
+      "correct_answer": "schön"
+    },
+    {
+      "word_id": "misc_011",
+      "type": "select",
+      "sentence_display": "Das Buch liegt ___ dem Tisch.",
+      "correct_answer": "auf"
+    },
+    {
+      "word_id": "misc_011",
+      "type": "fill_blank",
+      "sentence_display": "Ich stehe a_f dem Berg.",
+      "correct_answer": "auf"
+    },
+    {
+      "word_id": "misc_011",
+      "type": "dictation",
+      "correct_answer": "auf"
+    },
+    {
+      "word_id": "misc_012",
+      "type": "select",
+      "sentence_display": "Der Hund schläft ___ dem Bett.",
+      "correct_answer": "unter"
+    },
+    {
+      "word_id": "misc_012",
+      "type": "fill_blank",
+      "sentence_display": "Das Kind versteckt sich u____r dem Tisch.",
+      "correct_answer": "unter"
+    },
+    {
+      "word_id": "misc_012",
+      "type": "dictation",
+      "correct_answer": "unter"
+    },
+    {
+      "word_id": "misc_013",
+      "type": "select",
+      "sentence_display": "Ich habe ein ___es Fahrrad bekommen.",
+      "correct_answer": "neu"
+    },
+    {
+      "word_id": "misc_013",
+      "type": "fill_blank",
+      "sentence_display": "Mein Turnbeutel ist ganz n_u.",
+      "correct_answer": "neu"
+    },
+    {
+      "word_id": "misc_013",
+      "type": "dictation",
+      "correct_answer": "neu"
+    },
+    {
+      "word_id": "misc_014",
+      "type": "select",
+      "sentence_display": "Du solltest immer ___ zu mir sein.",
+      "correct_answer": "ehrlich"
+    },
+    {
+      "word_id": "misc_014",
+      "type": "fill_blank",
+      "sentence_display": "Das war eine e______h Antwort.",
+      "correct_answer": "ehrlich"
+    },
+    {
+      "word_id": "misc_014",
+      "type": "dictation",
+      "correct_answer": "ehrlich"
+    },
+    {
+      "word_id": "misc_015",
+      "type": "select",
+      "sentence_display": "Heute bin ich besonders ___.",
+      "correct_answer": "fröhlich"
+    },
+    {
+      "word_id": "misc_015",
+      "type": "fill_blank",
+      "sentence_display": "Wir singen ein f_______h Lied.",
+      "correct_answer": "fröhlich"
+    },
+    {
+      "word_id": "misc_015",
+      "type": "dictation",
+      "correct_answer": "fröhlich"
+    },
+    {
+      "word_id": "misc_016",
+      "type": "select",
+      "sentence_display": "Ich spiele ___ draußen im Garten.",
+      "correct_answer": "gerne"
+    },
+    {
+      "word_id": "misc_016",
+      "type": "fill_blank",
+      "sentence_display": "Das mache ich g____e.",
+      "correct_answer": "gerne"
+    },
+    {
+      "word_id": "misc_016",
+      "type": "dictation",
+      "correct_answer": "gerne"
+    },
+    {
+      "word_id": "misc_017",
+      "type": "select",
+      "sentence_display": "Ich bin ___, dass wir heute keine Hausaufgabe haben.",
+      "correct_answer": "froh"
+    },
+    {
+      "word_id": "misc_017",
+      "type": "fill_blank",
+      "sentence_display": "Alle sind f__h über das schöne Wetter.",
+      "correct_answer": "froh"
+    },
+    {
+      "word_id": "misc_017",
+      "type": "dictation",
+      "correct_answer": "froh"
+    },
+    {
+      "word_id": "misc_018",
+      "type": "select",
+      "sentence_display": "Wenn mein Spielzeug kaputt ist, bin ich ___.",
+      "correct_answer": "traurig"
+    },
+    {
+      "word_id": "misc_018",
+      "type": "fill_blank",
+      "sentence_display": "Guck nicht so t_____g.",
+      "correct_answer": "traurig"
+    },
+    {
+      "word_id": "misc_018",
+      "type": "dictation",
+      "correct_answer": "traurig"
+    },
+    {
+      "word_id": "misc_019",
+      "type": "select",
+      "sentence_display": "___ gehen wir nach der Schule auf den Spielplatz.",
+      "correct_answer": "manchmal"
+    },
+    {
+      "word_id": "misc_019",
+      "type": "fill_blank",
+      "sentence_display": "Ich esse m_______l ein Eis.",
+      "correct_answer": "manchmal"
+    },
+    {
+      "word_id": "misc_019",
+      "type": "dictation",
+      "correct_answer": "manchmal"
+    },
+    {
+      "word_id": "misc_020",
+      "type": "select",
+      "sentence_display": "Ich darf ___ alleine über die große Straße gehen.",
+      "correct_answer": "nie"
+    },
+    {
+      "word_id": "misc_020",
+      "type": "fill_blank",
+      "sentence_display": "Das habe ich n_e vergessen.",
+      "correct_answer": "nie"
+    },
+    {
+      "word_id": "misc_020",
+      "type": "dictation",
+      "correct_answer": "nie"
+    },
+    {
+      "word_id": "misc_021",
+      "type": "select",
+      "sentence_display": "Ich habe ___ heute keine Zeit zum Spielen.",
+      "correct_answer": "leider"
+    },
+    {
+      "word_id": "misc_021",
+      "type": "fill_blank",
+      "sentence_display": "L____r regnet es heute draußen.",
+      "correct_answer": "leider"
+    },
+    {
+      "word_id": "misc_021",
+      "type": "dictation",
+      "correct_answer": "leider"
+    },
+    {
+      "word_id": "misc_022",
+      "type": "select",
+      "sentence_display": "Das Buch ist wirklich sehr ___.",
+      "correct_answer": "spannend"
+    },
+    {
+      "word_id": "misc_022",
+      "type": "fill_blank",
+      "sentence_display": "Der Film im Kino war s______d.",
+      "correct_answer": "spannend"
+    },
+    {
+      "word_id": "misc_022",
+      "type": "dictation",
+      "correct_answer": "spannend"
+    },
+    {
+      "word_id": "misc_023",
+      "type": "select",
+      "sentence_display": "Ich wollte ___ schon längst fertig sein.",
+      "correct_answer": "eigentlich"
+    },
+    {
+      "word_id": "misc_023",
+      "type": "fill_blank",
+      "sentence_display": "Was machst du e________h gerade?",
+      "correct_answer": "eigentlich"
+    },
+    {
+      "word_id": "misc_023",
+      "type": "dictation",
+      "correct_answer": "eigentlich"
+    },
+    {
+      "word_id": "misc_024",
+      "type": "select",
+      "sentence_display": "Es regnet, aber wir gehen ___ raus.",
+      "correct_answer": "trotzdem"
+    },
+    {
+      "word_id": "misc_024",
+      "type": "fill_blank",
+      "sentence_display": "Die Aufgabe war schwer, aber ich habe sie t______m gelöst.",
+      "correct_answer": "trotzdem"
+    },
+    {
+      "word_id": "misc_024",
+      "type": "dictation",
+      "correct_answer": "trotzdem"
+    },
+    {
+      "word_id": "misc_025",
+      "type": "select",
+      "sentence_display": "Wir müssen ___ sofort losgehen.",
+      "correct_answer": "jetzt"
+    },
+    {
+      "word_id": "misc_025",
+      "type": "fill_blank",
+      "sentence_display": "J____t ist die Pause zu Ende.",
+      "correct_answer": "jetzt"
+    },
+    {
+      "word_id": "misc_025",
+      "type": "dictation",
+      "correct_answer": "jetzt"
+    },
+    {
+      "word_id": "misc_026",
+      "type": "select",
+      "sentence_display": "Ich esse ___ Äpfel als Birnen.",
+      "correct_answer": "lieber"
+    },
+    {
+      "word_id": "misc_026",
+      "type": "fill_blank",
+      "sentence_display": "Möchtest du l____r Wasser oder Saft?",
+      "correct_answer": "lieber"
+    },
+    {
+      "word_id": "misc_026",
+      "type": "dictation",
+      "correct_answer": "lieber"
+    },
+    {
+      "word_id": "misc_027",
+      "type": "select",
+      "sentence_display": "Im Winter ist es draußen sehr ___.",
+      "correct_answer": "kalt"
+    },
+    {
+      "word_id": "misc_027",
+      "type": "fill_blank",
+      "sentence_display": "Das Wasser im Pool ist mir zu k__t.",
+      "correct_answer": "kalt"
+    },
+    {
+      "word_id": "misc_027",
+      "type": "dictation",
+      "correct_answer": "kalt"
+    },
+    {
+      "word_id": "misc_028",
+      "type": "select",
+      "sentence_display": "Der Hund bellt, weil er ___ ist.",
+      "correct_answer": "böse"
+    },
+    {
+      "word_id": "misc_028",
+      "type": "fill_blank",
+      "sentence_display": "Sei bitte nicht b__e auf mich.",
+      "correct_answer": "böse"
+    },
+    {
+      "word_id": "misc_028",
+      "type": "dictation",
+      "correct_answer": "böse"
+    },
+    {
+      "word_id": "misc_029",
+      "type": "select",
+      "sentence_display": "Das Radio ist viel zu ___ eingestellt.",
+      "correct_answer": "laut"
+    },
+    {
+      "word_id": "misc_029",
+      "type": "fill_blank",
+      "sentence_display": "Schrei bitte nicht so l__t.",
+      "correct_answer": "laut"
+    },
+    {
+      "word_id": "misc_029",
+      "type": "dictation",
+      "correct_answer": "laut"
+    },
+    {
+      "word_id": "misc_030",
+      "type": "select",
+      "sentence_display": "Im Leseeck müssen alle ___ sein.",
+      "correct_answer": "leise"
+    },
+    {
+      "word_id": "misc_030",
+      "type": "fill_blank",
+      "sentence_display": "Du musst ganz l____e flüstern.",
+      "correct_answer": "leise"
+    },
+    {
+      "word_id": "misc_030",
+      "type": "dictation",
+      "correct_answer": "leise"
+    }
+  ]
+}

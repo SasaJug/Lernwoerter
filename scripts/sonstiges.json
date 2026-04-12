@@ -1,0 +1,154 @@
+{
+  "words": [
+    {
+      "id": "misc_001",
+      "word": "hinten",
+      "category": "ADVERB"
+    },
+    {
+      "id": "misc_002",
+      "word": "vorne",
+      "category": "ADVERB"
+    },
+    {
+      "id": "misc_003",
+      "word": "bunt",
+      "category": "ADJEKTIV"
+    },
+    {
+      "id": "misc_004",
+      "word": "frisch",
+      "category": "ADJEKTIV"
+    },
+    {
+      "id": "misc_005",
+      "word": "am liebsten",
+      "category": "ADVERB"
+    },
+    {
+      "id": "misc_006",
+      "word": "gut",
+      "category": "ADJEKTIV"
+    },
+    {
+      "id": "misc_007",
+      "word": "besser",
+      "category": "ADJEKTIV"
+    },
+    {
+      "id": "misc_008",
+      "word": "besonders",
+      "category": "ADVERB"
+    },
+    {
+      "id": "misc_009",
+      "word": "fleißig",
+      "category": "ADJEKTIV"
+    },
+    {
+      "id": "misc_010",
+      "word": "schön",
+      "category": "ADJEKTIV"
+    },
+    {
+      "id": "misc_011",
+      "word": "auf",
+      "category": "PRÄPOSITION"
+    },
+    {
+      "id": "misc_012",
+      "word": "unter",
+      "category": "PRÄPOSITION"
+    },
+    {
+      "id": "misc_013",
+      "word": "neu",
+      "category": "ADJEKTIV"
+    },
+    {
+      "id": "misc_014",
+      "word": "ehrlich",
+      "category": "ADJEKTIV"
+    },
+    {
+      "id": "misc_015",
+      "word": "fröhlich",
+      "category": "ADJEKTIV"
+    },
+    {
+      "id": "misc_016",
+      "word": "gerne",
+      "category": "ADVERB"
+    },
+    {
+      "id": "misc_017",
+      "word": "froh",
+      "category": "ADJEKTIV"
+    },
+    {
+      "id": "misc_018",
+      "word": "traurig",
+      "category": "ADJEKTIV"
+    },
+    {
+      "id": "misc_019",
+      "word": "manchmal",
+      "category": "ADVERB"
+    },
+    {
+      "id": "misc_020",
+      "word": "nie",
+      "category": "ADVERB"
+    },
+    {
+      "id": "misc_021",
+      "word": "leider",
+      "category": "ADVERB"
+    },
+    {
+      "id": "misc_022",
+      "word": "spannend",
+      "category": "ADJEKTIV"
+    },
+    {
+      "id": "misc_023",
+      "word": "eigentlich",
+      "category": "ADVERB"
+    },
+    {
+      "id": "misc_024",
+      "word": "trotzdem",
+      "category": "KONJUNKTION"
+    },
+    {
+      "id": "misc_025",
+      "word": "jetzt",
+      "category": "ADVERB"
+    },
+    {
+      "id": "misc_026",
+      "word": "lieber",
+      "category": "ADVERB"
+    },
+    {
+      "id": "misc_027",
+      "word": "kalt",
+      "category": "ADJEKTIV"
+    },
+    {
+      "id": "misc_028",
+      "word": "böse",
+      "category": "ADJEKTIV"
+    },
+    {
+      "id": "misc_029",
+      "word": "laut",
+      "category": "ADJEKTIV"
+    },
+    {
+      "id": "misc_030",
+      "word": "leise",
+      "category": "ADJEKTIV"
+    }
+  ]
+}

@@ -1,0 +1,627 @@
+{
+  "words": [
+    {
+      "id": "nomen_001",
+      "word": "Bleistift",
+      "category": "NOUN",
+      "article": "der",
+      "plural": "Bleistifte"
+    },
+    {
+      "id": "nomen_002",
+      "word": "Buch",
+      "category": "NOUN",
+      "article": "das",
+      "plural": "Bücher"
+    },
+    {
+      "id": "nomen_003",
+      "word": "Füllfeder",
+      "category": "NOUN",
+      "article": "die",
+      "plural": "Füllfedern"
+    },
+    {
+      "id": "nomen_004",
+      "word": "Heft",
+      "category": "NOUN",
+      "article": "das",
+      "plural": "Hefte"
+    },
+    {
+      "id": "nomen_005",
+      "word": "Mappe",
+      "category": "NOUN",
+      "article": "die",
+      "plural": "Mappen"
+    },
+    {
+      "id": "nomen_006",
+      "word": "Spitzer",
+      "category": "NOUN",
+      "article": "der",
+      "plural": "Spitzer"
+    },
+    {
+      "id": "nomen_007",
+      "word": "Tier",
+      "category": "NOUN",
+      "article": "das",
+      "plural": "Tiere"
+    },
+    {
+      "id": "nomen_008",
+      "word": "Hase",
+      "category": "NOUN",
+      "article": "der",
+      "plural": "Hasen"
+    },
+    {
+      "id": "nomen_009",
+      "word": "Hund",
+      "category": "NOUN",
+      "article": "der",
+      "plural": "Hunde"
+    },
+    {
+      "id": "nomen_010",
+      "word": "Katze",
+      "category": "NOUN",
+      "article": "die",
+      "plural": "Katzen"
+    },
+    {
+      "id": "nomen_011",
+      "word": "Abstand",
+      "category": "NOUN",
+      "article": "der",
+      "plural": "Abstände"
+    },
+    {
+      "id": "nomen_012",
+      "word": "Blickkontakt",
+      "category": "NOUN",
+      "article": "der",
+      "plural": "Blickkontakte"
+    },
+    {
+      "id": "nomen_013",
+      "word": "Regel",
+      "category": "NOUN",
+      "article": "die",
+      "plural": "Regeln"
+    },
+    {
+      "id": "nomen_014",
+      "word": "Bruder",
+      "category": "NOUN",
+      "article": "der",
+      "plural": "Brüder"
+    },
+    {
+      "id": "nomen_015",
+      "word": "Mutter",
+      "category": "NOUN",
+      "article": "die",
+      "plural": "Mütter"
+    },
+    {
+      "id": "nomen_016",
+      "word": "Nomen",
+      "category": "NOUN",
+      "article": "das",
+      "plural": "Nomen"
+    },
+    {
+      "id": "nomen_017",
+      "word": "Schwester",
+      "category": "NOUN",
+      "article": "die",
+      "plural": "Schwestern"
+    },
+    {
+      "id": "nomen_018",
+      "word": "Vater",
+      "category": "NOUN",
+      "article": "der",
+      "plural": "Väter"
+    },
+    {
+      "id": "nomen_019",
+      "word": "Ampel",
+      "category": "NOUN",
+      "article": "die",
+      "plural": "Ampeln"
+    },
+    {
+      "id": "nomen_020",
+      "word": "Auto",
+      "category": "NOUN",
+      "article": "das",
+      "plural": "Autos"
+    },
+    {
+      "id": "nomen_021",
+      "word": "Bus",
+      "category": "NOUN",
+      "article": "der",
+      "plural": "Busse"
+    },
+    {
+      "id": "nomen_022",
+      "word": "Straße",
+      "category": "NOUN",
+      "article": "die",
+      "plural": "Straßen"
+    },
+    {
+      "id": "nomen_023",
+      "word": "Abend",
+      "category": "NOUN",
+      "article": "der",
+      "plural": "Abende"
+    },
+    {
+      "id": "nomen_024",
+      "word": "Ameise",
+      "category": "NOUN",
+      "article": "die",
+      "plural": "Ameisen"
+    },
+    {
+      "id": "nomen_025",
+      "word": "Bett",
+      "category": "NOUN",
+      "article": "das",
+      "plural": "Betten"
+    },
+    {
+      "id": "nomen_026",
+      "word": "Birne",
+      "category": "NOUN",
+      "article": "die",
+      "plural": "Birnen"
+    },
+    {
+      "id": "nomen_027",
+      "word": "Limonade",
+      "category": "NOUN",
+      "article": "die",
+      "plural": "Limonaden"
+    },
+    {
+      "id": "nomen_028",
+      "word": "Mund",
+      "category": "NOUN",
+      "article": "der",
+      "plural": "Münder"
+    },
+    {
+      "id": "nomen_029",
+      "word": "Ruder",
+      "category": "NOUN",
+      "article": "das",
+      "plural": "Ruder"
+    },
+    {
+      "id": "nomen_030",
+      "word": "Saal",
+      "category": "NOUN",
+      "article": "der",
+      "plural": "Säle"
+    },
+    {
+      "id": "nomen_031",
+      "word": "Sommer",
+      "category": "NOUN",
+      "article": "der",
+      "plural": "Sommer"
+    },
+    {
+      "id": "nomen_032",
+      "word": "Ton",
+      "category": "NOUN",
+      "article": "der",
+      "plural": "Töne"
+    },
+    {
+      "id": "nomen_033",
+      "word": "Traube",
+      "category": "NOUN",
+      "article": "die",
+      "plural": "Trauben"
+    },
+    {
+      "id": "nomen_034",
+      "word": "Blatt",
+      "category": "NOUN",
+      "article": "das",
+      "plural": "Blätter"
+    },
+    {
+      "id": "nomen_035",
+      "word": "Herbst",
+      "category": "NOUN",
+      "article": "der",
+      "plural": "Herbste"
+    },
+    {
+      "id": "nomen_036",
+      "word": "Wind",
+      "category": "NOUN",
+      "article": "der",
+      "plural": "Winde"
+    },
+    {
+      "id": "nomen_037",
+      "word": "Apfel",
+      "category": "NOUN",
+      "article": "der",
+      "plural": "Äpfel"
+    },
+    {
+      "id": "nomen_038",
+      "word": "Blume",
+      "category": "NOUN",
+      "article": "die",
+      "plural": "Blumen"
+    },
+    {
+      "id": "nomen_039",
+      "word": "Brille",
+      "category": "NOUN",
+      "article": "die",
+      "plural": "Brillen"
+    },
+    {
+      "id": "nomen_040",
+      "word": "Flugzeug",
+      "category": "NOUN",
+      "article": "das",
+      "plural": "Flugzeuge"
+    },
+    {
+      "id": "nomen_041",
+      "word": "Kind",
+      "category": "NOUN",
+      "article": "das",
+      "plural": "Kinder"
+    },
+    {
+      "id": "nomen_042",
+      "word": "Ohr",
+      "category": "NOUN",
+      "article": "das",
+      "plural": "Ohren"
+    },
+    {
+      "id": "nomen_043",
+      "word": "Schule",
+      "category": "NOUN",
+      "article": "die",
+      "plural": "Schulen"
+    },
+    {
+      "id": "nomen_044",
+      "word": "Tasche",
+      "category": "NOUN",
+      "article": "die",
+      "plural": "Taschen"
+    },
+    {
+      "id": "nomen_045",
+      "word": "Tisch",
+      "category": "NOUN",
+      "article": "der",
+      "plural": "Tische"
+    },
+    {
+      "id": "nomen_046",
+      "word": "Brot",
+      "category": "NOUN",
+      "article": "das",
+      "plural": "Brote"
+    },
+    {
+      "id": "nomen_047",
+      "word": "Gemüse",
+      "category": "NOUN",
+      "article": "das",
+      "plural": "Gemüse"
+    },
+    {
+      "id": "nomen_048",
+      "word": "Käse",
+      "category": "NOUN",
+      "article": "der",
+      "plural": "Käse"
+    },
+    {
+      "id": "nomen_049",
+      "word": "Markt",
+      "category": "NOUN",
+      "article": "der",
+      "plural": "Märkte"
+    },
+    {
+      "id": "nomen_050",
+      "word": "Nudel",
+      "category": "NOUN",
+      "article": "die",
+      "plural": "Nudeln"
+    },
+    {
+      "id": "nomen_051",
+      "word": "Finger",
+      "category": "NOUN",
+      "article": "der",
+      "plural": "Finger"
+    },
+    {
+      "id": "nomen_052",
+      "word": "Gras",
+      "category": "NOUN",
+      "article": "das",
+      "plural": "Gräser"
+    },
+    {
+      "id": "nomen_053",
+      "word": "Maus",
+      "category": "NOUN",
+      "article": "die",
+      "plural": "Mäuse"
+    },
+    {
+      "id": "nomen_054",
+      "word": "Pferd",
+      "category": "NOUN",
+      "article": "das",
+      "plural": "Pferde"
+    },
+    {
+      "id": "nomen_055",
+      "word": "Ring",
+      "category": "NOUN",
+      "article": "der",
+      "plural": "Ringe"
+    },
+    {
+      "id": "nomen_056",
+      "word": "Tante",
+      "category": "NOUN",
+      "article": "die",
+      "plural": "Tanten"
+    },
+    {
+      "id": "nomen_057",
+      "word": "Weg",
+      "category": "NOUN",
+      "article": "der",
+      "plural": "Wege"
+    },
+    {
+      "id": "nomen_058",
+      "word": "Brief",
+      "category": "NOUN",
+      "article": "der",
+      "plural": "Briefe"
+    },
+    {
+      "id": "nomen_059",
+      "word": "Maler",
+      "category": "NOUN",
+      "article": "der",
+      "plural": "Maler"
+    },
+    {
+      "id": "nomen_060",
+      "word": "Malerin",
+      "category": "NOUN",
+      "article": "die",
+      "plural": "Malerinnen"
+    },
+    {
+      "id": "nomen_061",
+      "word": "Bild",
+      "category": "NOUN",
+      "article": "das",
+      "plural": "Bilder"
+    },
+    {
+      "id": "nomen_062",
+      "word": "Gedicht",
+      "category": "NOUN",
+      "article": "das",
+      "plural": "Gedichte"
+    },
+    {
+      "id": "nomen_063",
+      "word": "Haus",
+      "category": "NOUN",
+      "article": "das",
+      "plural": "Häuser"
+    },
+    {
+      "id": "nomen_064",
+      "word": "Freund",
+      "category": "NOUN",
+      "article": "der",
+      "plural": "Freunde"
+    },
+    {
+      "id": "nomen_065",
+      "word": "Freundin",
+      "category": "NOUN",
+      "article": "die",
+      "plural": "Freundinnen"
+    },
+    {
+      "id": "nomen_066",
+      "word": "Sitznachbar",
+      "category": "NOUN",
+      "article": "der",
+      "plural": "Sitznachbarn"
+    },
+    {
+      "id": "nomen_067",
+      "word": "Zweierreihe",
+      "category": "NOUN",
+      "article": "die",
+      "plural": "Zweierreihen"
+    },
+    {
+      "id": "nomen_068",
+      "word": "Weihnachtsmann",
+      "category": "NOUN",
+      "article": "der",
+      "plural": "Weihnachtsmänner"
+    },
+    {
+      "id": "nomen_069",
+      "word": "Wiederholung",
+      "category": "NOUN",
+      "article": "die",
+      "plural": "Wiederholungen"
+    },
+    {
+      "id": "nomen_070",
+      "word": "Montag",
+      "category": "NOUN",
+      "article": "der",
+      "plural": "Montage"
+    },
+    {
+      "id": "nomen_071",
+      "word": "Dienstag",
+      "category": "NOUN",
+      "article": "der",
+      "plural": "Dienstage"
+    },
+    {
+      "id": "nomen_072",
+      "word": "Mittwoch",
+      "category": "NOUN",
+      "article": "der",
+      "plural": "Mittwoche"
+    },
+    {
+      "id": "nomen_073",
+      "word": "Donnerstag",
+      "category": "NOUN",
+      "article": "der",
+      "plural": "Malerin"
+    },
+    {
+      "id": "nomen_074",
+      "word": "Freitag",
+      "category": "NOUN",
+      "article": "der",
+      "plural": "Freitage"
+    },
+    {
+      "id": "nomen_075",
+      "word": "Samstag",
+      "category": "NOUN",
+      "article": "der",
+      "plural": "Samstage"
+    },
+    {
+      "id": "nomen_076",
+      "word": "Sonntag",
+      "category": "NOUN",
+      "article": "der",
+      "plural": "Sonntage"
+    },
+    {
+      "id": "nomen_077",
+      "word": "Tag",
+      "category": "NOUN",
+      "article": "der",
+      "plural": "Tage"
+    },
+    {
+      "id": "nomen_078",
+      "word": "Sonne",
+      "category": "NOUN",
+      "article": "die",
+      "plural": "Sonnen"
+    },
+    {
+      "id": "nomen_079",
+      "word": "Ausflug",
+      "category": "NOUN",
+      "article": "der",
+      "plural": "Ausflüge"
+    },
+    {
+      "id": "nomen_080",
+      "word": "Geschenk",
+      "category": "NOUN",
+      "article": "das",
+      "plural": "Geschenke"
+    },
+    {
+      "id": "nomen_081",
+      "word": "Mensch",
+      "category": "NOUN",
+      "article": "der",
+      "plural": "Menschen"
+    },
+    {
+      "id": "nomen_082",
+      "word": "Jahr",
+      "category": "NOUN",
+      "article": "das",
+      "plural": "Jahre"
+    },
+    {
+      "id": "nomen_083",
+      "word": "Monat",
+      "category": "NOUN",
+      "article": "der",
+      "plural": "Monate"
+    },
+    {
+      "id": "nomen_084",
+      "word": "Woche",
+      "category": "NOUN",
+      "article": "die",
+      "plural": "Wochen"
+    },
+    {
+      "id": "nomen_085",
+      "word": "Geburtstag",
+      "category": "NOUN",
+      "article": "der",
+      "plural": "Geburtstage"
+    },
+    {
+      "id": "nomen_086",
+      "word": "Uhr",
+      "category": "NOUN",
+      "article": "die",
+      "plural": "Uhren"
+    },
+    {
+      "id": "nomen_087",
+      "word": "Schnee",
+      "category": "NOUN",
+      "article": "der",
+      "plural": "-"
+    },
+    {
+      "id": "nomen_088",
+      "word": "Hexe",
+      "category": "NOUN",
+      "article": "die",
+      "plural": "Hexen"
+    },
+    {
+      "id": "nomen_089",
+      "word": "König",
+      "category": "NOUN",
+      "article": "der",
+      "plural": "Könige"
+    }
+  ]
+}

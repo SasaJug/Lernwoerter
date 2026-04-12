@@ -1,0 +1,1517 @@
+{
+  "quiz": [
+    {
+      "word_id": "nomen_001",
+      "type": "select",
+      "sentence_display": "Ich spitze meinen ___, um ein Bild zu malen.",
+      "correct_answer": "Bleistift"
+    },
+    {
+      "word_id": "nomen_001",
+      "type": "fill_blank",
+      "sentence_display": "In meiner Schultasche liegen drei B_________e.",
+      "correct_answer": "Bleistifte"
+    },
+    {
+      "word_id": "nomen_001",
+      "type": "dictation",
+      "correct_answer": "der Bleistift"
+    },
+    {
+      "word_id": "nomen_002",
+      "type": "select",
+      "sentence_display": "Abends liest mir Mama eine Geschichte aus dem ___ vor.",
+      "correct_answer": "Buch"
+    },
+    {
+      "word_id": "nomen_002",
+      "type": "fill_blank",
+      "sentence_display": "Im Regal stehen viele spannende B_____r.",
+      "correct_answer": "Bücher"
+    },
+    {
+      "word_id": "nomen_002",
+      "type": "dictation",
+      "correct_answer": "das Buch"
+    },
+    {
+      "word_id": "nomen_003",
+      "type": "select",
+      "sentence_display": "Vorsicht, die ___ macht blaue Tintenkleckse!",
+      "correct_answer": "Füllfeder"
+    },
+    {
+      "word_id": "nomen_003",
+      "type": "fill_blank",
+      "sentence_display": "Ich schreibe ordentlich mit meiner F________r.",
+      "correct_answer": "Füllfeder"
+    },
+    {
+      "word_id": "nomen_003",
+      "type": "dictation",
+      "correct_answer": "die Füllfeder"
+    },
+    {
+      "word_id": "nomen_004",
+      "type": "select",
+      "sentence_display": "Ich schreibe die Rechenaufgabe in mein ___.",
+      "correct_answer": "Heft"
+    },
+    {
+      "word_id": "nomen_004",
+      "type": "fill_blank",
+      "sentence_display": "Ich habe ein kariertes und zwei linierte H___e.",
+      "correct_answer": "Hefte"
+    },
+    {
+      "word_id": "nomen_004",
+      "type": "dictation",
+      "correct_answer": "das Heft"
+    },
+    {
+      "word_id": "nomen_005",
+      "type": "select",
+      "sentence_display": "Ich hefte meine Zeichnung in die ___ ein.",
+      "correct_answer": "Mappe"
+    },
+    {
+      "word_id": "nomen_005",
+      "type": "fill_blank",
+      "sentence_display": "In meiner Schultasche sind drei bunte M____n.",
+      "correct_answer": "Mappen"
+    },
+    {
+      "word_id": "nomen_005",
+      "type": "dictation",
+      "correct_answer": "die Mappe"
+    },
+    {
+      "word_id": "nomen_006",
+      "type": "select",
+      "sentence_display": "Wenn der Bleistift stumpf ist, brauche ich einen ___.",
+      "correct_answer": "Spitzer"
+    },
+    {
+      "word_id": "nomen_006",
+      "type": "fill_blank",
+      "sentence_display": "Ich leere den Abfall aus meinem S_____r.",
+      "correct_answer": "Spitzer"
+    },
+    {
+      "word_id": "nomen_006",
+      "type": "dictation",
+      "correct_answer": "der Spitzer"
+    },
+    {
+      "word_id": "nomen_007",
+      "type": "select",
+      "sentence_display": "Ein Elefant ist ein sehr großes ___.",
+      "correct_answer": "Tier"
+    },
+    {
+      "word_id": "nomen_007",
+      "type": "fill_blank",
+      "sentence_display": "Im Zoo wohnen viele wilde T___e.",
+      "correct_answer": "Tiere"
+    },
+    {
+      "word_id": "nomen_007",
+      "type": "dictation",
+      "correct_answer": "das Tier"
+    },
+    {
+      "word_id": "nomen_008",
+      "type": "select",
+      "sentence_display": "Der ___ hat lange Ohren und hoppelt.",
+      "correct_answer": "Hase"
+    },
+    {
+      "word_id": "nomen_008",
+      "type": "fill_blank",
+      "sentence_display": "Auf der Wiese sitzen zwei H___n.",
+      "correct_answer": "Hasen"
+    },
+    {
+      "word_id": "nomen_008",
+      "type": "dictation",
+      "correct_answer": "der Hase"
+    },
+    {
+      "word_id": "nomen_009",
+      "type": "select",
+      "sentence_display": "Unser ___ bellt laut, wenn es an der Tür klingelt.",
+      "correct_answer": "Hund"
+    },
+    {
+      "word_id": "nomen_009",
+      "type": "fill_blank",
+      "sentence_display": "Auf dem Spielplatz spielen zwei kleine H___e.",
+      "correct_answer": "Hunde"
+    },
+    {
+      "word_id": "nomen_009",
+      "type": "dictation",
+      "correct_answer": "der Hund"
+    },
+    {
+      "word_id": "nomen_010",
+      "type": "select",
+      "sentence_display": "Die ___ schnurrt, wenn ich sie streichle.",
+      "correct_answer": "Katze"
+    },
+    {
+      "word_id": "nomen_010",
+      "type": "fill_blank",
+      "sentence_display": "Unsere K___e fängt gerne Mäuse im Garten.",
+      "correct_answer": "Katze"
+    },
+    {
+      "word_id": "nomen_010",
+      "type": "dictation",
+      "correct_answer": "die Katze"
+    },
+    {
+      "word_id": "nomen_011",
+      "type": "select",
+      "sentence_display": "Haltet bitte genug ___, damit ihr euch nicht ansteckt.",
+      "correct_answer": "Abstand"
+    },
+    {
+      "word_id": "nomen_011",
+      "type": "fill_blank",
+      "sentence_display": "Zwischen den Autos muss ein großer A_____d sein.",
+      "correct_answer": "Abstand"
+    },
+    {
+      "word_id": "nomen_011",
+      "type": "dictation",
+      "correct_answer": "der Abstand"
+    },
+    {
+      "word_id": "nomen_012",
+      "type": "select",
+      "sentence_display": "Wenn du mit jemandem sprichst, ist ___ wichtig.",
+      "correct_answer": "Blickkontakt"
+    },
+    {
+      "word_id": "nomen_012",
+      "type": "fill_blank",
+      "sentence_display": "Schau mir in die Augen und halte B__________t.",
+      "correct_answer": "Blickkontakt"
+    },
+    {
+      "word_id": "nomen_012",
+      "type": "dictation",
+      "correct_answer": "der Blickkontakt"
+    },
+    {
+      "word_id": "nomen_013",
+      "type": "select",
+      "sentence_display": "In der Schule gibt es eine wichtige ___, die wir einhalten.",
+      "correct_answer": "Regel"
+    },
+    {
+      "word_id": "nomen_013",
+      "type": "fill_blank",
+      "sentence_display": "Beim Spiel müssen wir die R____n beachten.",
+      "correct_answer": "Regeln"
+    },
+    {
+      "word_id": "nomen_013",
+      "type": "dictation",
+      "correct_answer": "die Regel"
+    },
+    {
+      "word_id": "nomen_014",
+      "type": "select",
+      "sentence_display": "Ich spiele Fußball mit meinem ___.",
+      "correct_answer": "Bruder"
+    },
+    {
+      "word_id": "nomen_014",
+      "type": "fill_blank",
+      "sentence_display": "Tim und Paul sind B_____r.",
+      "correct_answer": "Brüder"
+    },
+    {
+      "word_id": "nomen_014",
+      "type": "dictation",
+      "correct_answer": "der Bruder"
+    },
+    {
+      "word_id": "nomen_015",
+      "type": "select",
+      "sentence_display": "Meine ___ kocht heute eine leckere Suppe.",
+      "correct_answer": "Mutter"
+    },
+    {
+      "word_id": "nomen_015",
+      "type": "fill_blank",
+      "sentence_display": "Im Park sitzen viele M_____r auf der Bank.",
+      "correct_answer": "Mütter"
+    },
+    {
+      "word_id": "nomen_015",
+      "type": "dictation",
+      "correct_answer": "die Mutter"
+    },
+    {
+      "word_id": "nomen_016",
+      "type": "select",
+      "sentence_display": "Namen für Menschen, Tiere und Dinge nennen wir ___.",
+      "correct_answer": "Nomen"
+    },
+    {
+      "word_id": "nomen_016",
+      "type": "fill_blank",
+      "sentence_display": "Alle N___n werden großgeschrieben.",
+      "correct_answer": "Nomen"
+    },
+    {
+      "word_id": "nomen_016",
+      "type": "dictation",
+      "correct_answer": "das Nomen"
+    },
+    {
+      "word_id": "nomen_017",
+      "type": "select",
+      "sentence_display": "Meine ___ leiht mir ihre Malsachen.",
+      "correct_answer": "Schwester"
+    },
+    {
+      "word_id": "nomen_017",
+      "type": "fill_blank",
+      "sentence_display": "Ich habe zwei S_________n.",
+      "correct_answer": "Schwestern"
+    },
+    {
+      "word_id": "nomen_017",
+      "type": "dictation",
+      "correct_answer": "die Schwester"
+    },
+    {
+      "word_id": "nomen_018",
+      "type": "select",
+      "sentence_display": "Mein ___ liest am Abend die Zeitung.",
+      "correct_answer": "Vater"
+    },
+    {
+      "word_id": "nomen_018",
+      "type": "fill_blank",
+      "sentence_display": "Die V____r gehen mit ihren Kindern spazieren.",
+      "correct_answer": "Väter"
+    },
+    {
+      "word_id": "nomen_018",
+      "type": "dictation",
+      "correct_answer": "der Vater"
+    },
+    {
+      "word_id": "nomen_019",
+      "type": "select",
+      "sentence_display": "Wir bleiben stehen, wenn die ___ rot ist.",
+      "correct_answer": "Ampel"
+    },
+    {
+      "word_id": "nomen_019",
+      "type": "fill_blank",
+      "sentence_display": "An der Kreuzung stehen zwei A____n.",
+      "correct_answer": "Ampeln"
+    },
+    {
+      "word_id": "nomen_019",
+      "type": "dictation",
+      "correct_answer": "die Ampel"
+    },
+    {
+      "word_id": "nomen_020",
+      "type": "select",
+      "sentence_display": "Papa parkt unser ___ in der Garage.",
+      "correct_answer": "Auto"
+    },
+    {
+      "word_id": "nomen_020",
+      "type": "fill_blank",
+      "sentence_display": "Auf der Autobahn fahren viele A___s.",
+      "correct_answer": "Autos"
+    },
+    {
+      "word_id": "nomen_020",
+      "type": "dictation",
+      "correct_answer": "das Auto"
+    },
+    {
+      "word_id": "nomen_021",
+      "type": "select",
+      "sentence_display": "Viele Kinder fahren mit dem ___ zur Schule.",
+      "correct_answer": "Bus"
+    },
+    {
+      "word_id": "nomen_021",
+      "type": "fill_blank",
+      "sentence_display": "An der Haltestelle warten zwei B____e.",
+      "correct_answer": "Busse"
+    },
+    {
+      "word_id": "nomen_021",
+      "type": "dictation",
+      "correct_answer": "der Bus"
+    },
+    {
+      "word_id": "nomen_022",
+      "type": "select",
+      "sentence_display": "Schau links und rechts, bevor du über die ___ gehst.",
+      "correct_answer": "Straße"
+    },
+    {
+      "word_id": "nomen_022",
+      "type": "fill_blank",
+      "sentence_display": "In der Stadt gibt es viele breite S_____n.",
+      "correct_answer": "Straßen"
+    },
+    {
+      "word_id": "nomen_022",
+      "type": "dictation",
+      "correct_answer": "die Straße"
+    },
+    {
+      "word_id": "nomen_023",
+      "type": "select",
+      "sentence_display": "Am ___ gehen wir alle schlafen.",
+      "correct_answer": "Abend"
+    },
+    {
+      "word_id": "nomen_023",
+      "type": "fill_blank",
+      "sentence_display": "Wir haben diese Woche viele schöne A____e erlebt.",
+      "correct_answer": "Abende"
+    },
+    {
+      "word_id": "nomen_023",
+      "type": "dictation",
+      "correct_answer": "der Abend"
+    },
+    {
+      "word_id": "nomen_024",
+      "type": "select",
+      "sentence_display": "Die kleine ___ trägt ein großes Blatt.",
+      "correct_answer": "Ameise"
+    },
+    {
+      "word_id": "nomen_024",
+      "type": "fill_blank",
+      "sentence_display": "Im Wald krabbeln Millionen von A_____n.",
+      "correct_answer": "Ameisen"
+    },
+    {
+      "word_id": "nomen_024",
+      "type": "dictation",
+      "correct_answer": "die Ameise"
+    },
+    {
+      "word_id": "nomen_025",
+      "type": "select",
+      "sentence_display": "Ich liege gemütlich in meinem warmen ___.",
+      "correct_answer": "Bett"
+    },
+    {
+      "word_id": "nomen_025",
+      "type": "fill_blank",
+      "sentence_display": "Im Hotel gibt es zwei große B____n.",
+      "correct_answer": "Betten"
+    },
+    {
+      "word_id": "nomen_025",
+      "type": "dictation",
+      "correct_answer": "das Bett"
+    },
+    {
+      "word_id": "nomen_026",
+      "type": "select",
+      "sentence_display": "Die gelbe ___ schmeckt sehr süß und saftig.",
+      "correct_answer": "Birne"
+    },
+    {
+      "word_id": "nomen_026",
+      "type": "fill_blank",
+      "sentence_display": "Am Baum hängen viele reife B____n.",
+      "correct_answer": "Birnen"
+    },
+    {
+      "word_id": "nomen_026",
+      "type": "dictation",
+      "correct_answer": "die Birne"
+    },
+    {
+      "word_id": "nomen_027",
+      "type": "select",
+      "sentence_display": "Im Sommer trinken wir gerne kalte ___.",
+      "correct_answer": "Limonade"
+    },
+    {
+      "word_id": "nomen_027",
+      "type": "fill_blank",
+      "sentence_display": "Wir mischen uns bunte L_______n mit Eiswürfeln.",
+      "correct_answer": "Limonaden"
+    },
+    {
+      "word_id": "nomen_027",
+      "type": "dictation",
+      "correct_answer": "die Limonade"
+    },
+    {
+      "word_id": "nomen_028",
+      "type": "select",
+      "sentence_display": "Ich stecke mir ein Stück Brot in den ___.",
+      "correct_answer": "Mund"
+    },
+    {
+      "word_id": "nomen_028",
+      "type": "fill_blank",
+      "sentence_display": "Nach dem Essen putzen sich die Kinder die M____r ab.",
+      "correct_answer": "Münder"
+    },
+    {
+      "word_id": "nomen_028",
+      "type": "dictation",
+      "correct_answer": "der Mund"
+    },
+    {
+      "word_id": "nomen_029",
+      "type": "select",
+      "sentence_display": "Das Boot hat ein ___ aus Holz zum Rudern.",
+      "correct_answer": "Ruder"
+    },
+    {
+      "word_id": "nomen_029",
+      "type": "fill_blank",
+      "sentence_display": "Das Schiff hat links und rechts zwei R___r.",
+      "correct_answer": "Ruder"
+    },
+    {
+      "word_id": "nomen_029",
+      "type": "dictation",
+      "correct_answer": "das Ruder"
+    },
+    {
+      "word_id": "nomen_030",
+      "type": "select",
+      "sentence_display": "Alle Schüler warten im großen ___ auf die Musik.",
+      "correct_answer": "Saal"
+    },
+    {
+      "word_id": "nomen_030",
+      "type": "fill_blank",
+      "sentence_display": "Im Schloss gibt es viele prächtige S__e.",
+      "correct_answer": "Säle"
+    },
+    {
+      "word_id": "nomen_030",
+      "type": "dictation",
+      "correct_answer": "der Saal"
+    },
+    {
+      "word_id": "nomen_031",
+      "type": "select",
+      "sentence_display": "Im ___ ist es draußen sehr heiß und wir gehen baden.",
+      "correct_answer": "Sommer"
+    },
+    {
+      "word_id": "nomen_031",
+      "type": "fill_blank",
+      "sentence_display": "Ich liebe die heißen S____r am Meer.",
+      "correct_answer": "Sommer"
+    },
+    {
+      "word_id": "nomen_031",
+      "type": "dictation",
+      "correct_answer": "der Sommer"
+    },
+    {
+      "word_id": "nomen_032",
+      "type": "select",
+      "sentence_display": "Die Flöte spielt einen sehr hohen ___.",
+      "correct_answer": "Ton"
+    },
+    {
+      "word_id": "nomen_032",
+      "type": "fill_blank",
+      "sentence_display": "In dem Lied hörst du viele schöne T___e.",
+      "correct_answer": "Töne"
+    },
+    {
+      "word_id": "nomen_032",
+      "type": "dictation",
+      "correct_answer": "der Ton"
+    },
+    {
+      "word_id": "nomen_033",
+      "type": "select",
+      "sentence_display": "Ich nasche eine süße ___ vom Weinstock.",
+      "correct_answer": "Traube"
+    },
+    {
+      "word_id": "nomen_033",
+      "type": "fill_blank",
+      "sentence_display": "In der Schüssel liegen grüne T_____n.",
+      "correct_answer": "Trauben"
+    },
+    {
+      "word_id": "nomen_033",
+      "type": "dictation",
+      "correct_answer": "die Traube"
+    },
+    {
+      "word_id": "nomen_034",
+      "type": "select",
+      "sentence_display": "Vom Baum fällt ein trockenes ___.",
+      "correct_answer": "Blatt"
+    },
+    {
+      "word_id": "nomen_034",
+      "type": "fill_blank",
+      "sentence_display": "Im Herbst fegen wir die bunten B______r zusammen.",
+      "correct_answer": "Blätter"
+    },
+    {
+      "word_id": "nomen_034",
+      "type": "dictation",
+      "correct_answer": "das Blatt"
+    },
+    {
+      "word_id": "nomen_035",
+      "type": "select",
+      "sentence_display": "Im ___ lassen wir bunte Drachen steigen.",
+      "correct_answer": "Herbst"
+    },
+    {
+      "word_id": "nomen_035",
+      "type": "fill_blank",
+      "sentence_display": "Nach dem Sommer beginnt der H____t.",
+      "correct_answer": "Herbst"
+    },
+    {
+      "word_id": "nomen_035",
+      "type": "dictation",
+      "correct_answer": "der Herbst"
+    },
+    {
+      "word_id": "nomen_036",
+      "type": "select",
+      "sentence_display": "Puste fest, als wärst du ein starker ___.",
+      "correct_answer": "Wind"
+    },
+    {
+      "word_id": "nomen_036",
+      "type": "fill_blank",
+      "sentence_display": "Auf dem Meer wehen heute starke W___e.",
+      "correct_answer": "Winde"
+    },
+    {
+      "word_id": "nomen_036",
+      "type": "dictation",
+      "correct_answer": "der Wind"
+    },
+    {
+      "word_id": "nomen_037",
+      "type": "select",
+      "sentence_display": "Ich beiße in einen knackigen ___.",
+      "correct_answer": "Apfel"
+    },
+    {
+      "word_id": "nomen_037",
+      "type": "fill_blank",
+      "sentence_display": "Wir pflücken im Garten rote Ä___l.",
+      "correct_answer": "Äpfel"
+    },
+    {
+      "word_id": "nomen_037",
+      "type": "dictation",
+      "correct_answer": "der Apfel"
+    },
+    {
+      "word_id": "nomen_038",
+      "type": "select",
+      "sentence_display": "Die Biene fliegt zu einer bunten ___.",
+      "correct_answer": "Blume"
+    },
+    {
+      "word_id": "nomen_038",
+      "type": "fill_blank",
+      "sentence_display": "Auf der Wiese blühen viele B____n.",
+      "correct_answer": "Blumen"
+    },
+    {
+      "word_id": "nomen_038",
+      "type": "dictation",
+      "correct_answer": "die Blume"
+    },
+    {
+      "word_id": "nomen_039",
+      "type": "select",
+      "sentence_display": "Opa sucht seine ___, damit er lesen kann.",
+      "correct_answer": "Brille"
+    },
+    {
+      "word_id": "nomen_039",
+      "type": "fill_blank",
+      "sentence_display": "Der Optiker verkauft viele neue B_____n.",
+      "correct_answer": "Brillen"
+    },
+    {
+      "word_id": "nomen_039",
+      "type": "dictation",
+      "correct_answer": "die Brille"
+    },
+    {
+      "word_id": "nomen_040",
+      "type": "select",
+      "sentence_display": "Hoch oben am Himmel fliegt ein großes ___.",
+      "correct_answer": "Flugzeug"
+    },
+    {
+      "word_id": "nomen_040",
+      "type": "fill_blank",
+      "sentence_display": "Am Flughafen starten viele F________e.",
+      "correct_answer": "Flugzeuge"
+    },
+    {
+      "word_id": "nomen_040",
+      "type": "dictation",
+      "correct_answer": "das Flugzeug"
+    },
+    {
+      "word_id": "nomen_041",
+      "type": "select",
+      "sentence_display": "Das kleine ___ spielt im Sandkasten.",
+      "correct_answer": "Kind"
+    },
+    {
+      "word_id": "nomen_041",
+      "type": "fill_blank",
+      "sentence_display": "In der Schule lernen viele K____r.",
+      "correct_answer": "Kinder"
+    },
+    {
+      "word_id": "nomen_041",
+      "type": "dictation",
+      "correct_answer": "das Kind"
+    },
+    {
+      "word_id": "nomen_042",
+      "type": "select",
+      "sentence_display": "Flüstere mir das Geheimnis leise ins ___.",
+      "correct_answer": "Ohr"
+    },
+    {
+      "word_id": "nomen_042",
+      "type": "fill_blank",
+      "sentence_display": "Der Hase hat zwei sehr lange O___n.",
+      "correct_answer": "Ohren"
+    },
+    {
+      "word_id": "nomen_042",
+      "type": "dictation",
+      "correct_answer": "das Ohr"
+    },
+    {
+      "word_id": "nomen_043",
+      "type": "select",
+      "sentence_display": "In der ___ lerne ich lesen und schreiben.",
+      "correct_answer": "Schule"
+    },
+    {
+      "word_id": "nomen_043",
+      "type": "fill_blank",
+      "sentence_display": "In unserer Stadt gibt es viele S_____n.",
+      "correct_answer": "Schulen"
+    },
+    {
+      "word_id": "nomen_043",
+      "type": "dictation",
+      "correct_answer": "die Schule"
+    },
+    {
+      "word_id": "nomen_044",
+      "type": "select",
+      "sentence_display": "Ich trage meine schwere ___ am Rücken.",
+      "correct_answer": "Tasche"
+    },
+    {
+      "word_id": "nomen_044",
+      "type": "fill_blank",
+      "sentence_display": "An der Garderobe hängen viele bunte T_____n.",
+      "correct_answer": "Taschen"
+    },
+    {
+      "word_id": "nomen_044",
+      "type": "dictation",
+      "correct_answer": "die Tasche"
+    },
+    {
+      "word_id": "nomen_045",
+      "type": "select",
+      "sentence_display": "Wir sitzen alle gemeinsam am ___ und essen.",
+      "correct_answer": "Tisch"
+    },
+    {
+      "word_id": "nomen_045",
+      "type": "fill_blank",
+      "sentence_display": "In der Klasse stehen viele T____e.",
+      "correct_answer": "Tische"
+    },
+    {
+      "word_id": "nomen_045",
+      "type": "dictation",
+      "correct_answer": "der Tisch"
+    },
+    {
+      "word_id": "nomen_046",
+      "type": "select",
+      "sentence_display": "Der Bäcker backt heute frisches ___.",
+      "correct_answer": "Brot"
+    },
+    {
+      "word_id": "nomen_046",
+      "type": "fill_blank",
+      "sentence_display": "In der Bäckerei duften viele verschiedene B___e.",
+      "correct_answer": "Brote"
+    },
+    {
+      "word_id": "nomen_046",
+      "type": "dictation",
+      "correct_answer": "das Brot"
+    },
+    {
+      "word_id": "nomen_047",
+      "type": "select",
+      "sentence_display": "Karotten und Gurken sind gesundes ___.",
+      "correct_answer": "Gemüse"
+    },
+    {
+      "word_id": "nomen_047",
+      "type": "fill_blank",
+      "sentence_display": "Ich esse jeden Tag frisches G____e.",
+      "correct_answer": "Gemüse"
+    },
+    {
+      "word_id": "nomen_047",
+      "type": "dictation",
+      "correct_answer": "das Gemüse"
+    },
+    {
+      "word_id": "nomen_048",
+      "type": "select",
+      "sentence_display": "Die Maus knabbert an einem Stück ___.",
+      "correct_answer": "Käse"
+    },
+    {
+      "word_id": "nomen_048",
+      "type": "fill_blank",
+      "sentence_display": "Auf meinem Brot liegt eine Scheibe K__e.",
+      "correct_answer": "Käse"
+    },
+    {
+      "word_id": "nomen_048",
+      "type": "dictation",
+      "correct_answer": "der Käse"
+    },
+    {
+      "word_id": "nomen_049",
+      "type": "select",
+      "sentence_display": "Wir kaufen Obst und Eier auf dem ___.",
+      "correct_answer": "Markt"
+    },
+    {
+      "word_id": "nomen_049",
+      "type": "fill_blank",
+      "sentence_display": "In der Stadt gibt es große M____e.",
+      "correct_answer": "Märkte"
+    },
+    {
+      "word_id": "nomen_049",
+      "type": "dictation",
+      "correct_answer": "der Markt"
+    },
+    {
+      "word_id": "nomen_050",
+      "type": "select",
+      "sentence_display": "Ich drehe die ___ mit der Gabel auf.",
+      "correct_answer": "Nudel"
+    },
+    {
+      "word_id": "nomen_050",
+      "type": "fill_blank",
+      "sentence_display": "Ich esse Spaghetti und andere N____n.",
+      "correct_answer": "Nudeln"
+    },
+    {
+      "word_id": "nomen_050",
+      "type": "dictation",
+      "correct_answer": "die Nudel"
+    },
+    {
+      "word_id": "nomen_051",
+      "type": "select",
+      "sentence_display": "An jeder Hand habe ich einen kleinen ___.",
+      "correct_answer": "Finger"
+    },
+    {
+      "word_id": "nomen_051",
+      "type": "fill_blank",
+      "sentence_display": "Ich wackle mit allen zehn F____n.",
+      "correct_answer": "Finger"
+    },
+    {
+      "word_id": "nomen_051",
+      "type": "dictation",
+      "correct_answer": "der Finger"
+    },
+    {
+      "word_id": "nomen_052",
+      "type": "select",
+      "sentence_display": "Die Kuh frisst das grüne ___ auf der Weide.",
+      "correct_answer": "Gras"
+    },
+    {
+      "word_id": "nomen_052",
+      "type": "fill_blank",
+      "sentence_display": "Im Wind wehen die hohen G____r.",
+      "correct_answer": "Gräser"
+    },
+    {
+      "word_id": "nomen_052",
+      "type": "dictation",
+      "correct_answer": "das Gras"
+    },
+    {
+      "word_id": "nomen_053",
+      "type": "select",
+      "sentence_display": "Die kleine ___ piepst und frisst gerne Käse.",
+      "correct_answer": "Maus"
+    },
+    {
+      "word_id": "nomen_053",
+      "type": "fill_blank",
+      "sentence_display": "Die Katze jagt im Garten zwei M____e.",
+      "correct_answer": "Mäuse"
+    },
+    {
+      "word_id": "nomen_053",
+      "type": "dictation",
+      "correct_answer": "die Maus"
+    },
+    {
+      "word_id": "nomen_054",
+      "type": "select",
+      "sentence_display": "Ich reite auf einem braunen ___.",
+      "correct_answer": "Pferd"
+    },
+    {
+      "word_id": "nomen_054",
+      "type": "fill_blank",
+      "sentence_display": "Auf dem Bauernhof stehen viele P____e.",
+      "correct_answer": "Pferde"
+    },
+    {
+      "word_id": "nomen_054",
+      "type": "dictation",
+      "correct_answer": "das Pferd"
+    },
+    {
+      "word_id": "nomen_055",
+      "type": "select",
+      "sentence_display": "Mama trägt einen goldenen ___ am Finger.",
+      "correct_answer": "Ring"
+    },
+    {
+      "word_id": "nomen_055",
+      "type": "fill_blank",
+      "sentence_display": "In der Schmuckdose liegen glänzende R___e.",
+      "correct_answer": "Ringe"
+    },
+    {
+      "word_id": "nomen_055",
+      "type": "dictation",
+      "correct_answer": "der Ring"
+    },
+    {
+      "word_id": "nomen_056",
+      "type": "select",
+      "sentence_display": "Die Schwester von Papa ist meine ___.",
+      "correct_answer": "Tante"
+    },
+    {
+      "word_id": "nomen_056",
+      "type": "fill_blank",
+      "sentence_display": "Zum Geburtstag kommen meine T____n zu Besuch.",
+      "correct_answer": "Tanten"
+    },
+    {
+      "word_id": "nomen_056",
+      "type": "dictation",
+      "correct_answer": "die Tante"
+    },
+    {
+      "word_id": "nomen_057",
+      "type": "select",
+      "sentence_display": "Wir laufen auf einem schmalen ___ durch den Wald.",
+      "correct_answer": "Weg"
+    },
+    {
+      "word_id": "nomen_057",
+      "type": "fill_blank",
+      "sentence_display": "In den Bergen gibt es viele steile W___e.",
+      "correct_answer": "Wege"
+    },
+    {
+      "word_id": "nomen_057",
+      "type": "dictation",
+      "correct_answer": "der Weg"
+    },
+    {
+      "word_id": "nomen_058",
+      "type": "select",
+      "sentence_display": "Ich schreibe meiner Oma einen langen ___.",
+      "correct_answer": "Brief"
+    },
+    {
+      "word_id": "nomen_058",
+      "type": "fill_blank",
+      "sentence_display": "Der Postbote bringt heute drei B____e.",
+      "correct_answer": "Briefe"
+    },
+    {
+      "word_id": "nomen_058",
+      "type": "dictation",
+      "correct_answer": "der Brief"
+    },
+    {
+      "word_id": "nomen_059",
+      "type": "select",
+      "sentence_display": "Der ___ streicht die Wand weiß an.",
+      "correct_answer": "Maler"
+    },
+    {
+      "word_id": "nomen_059",
+      "type": "fill_blank",
+      "sentence_display": "Zwei M____r stehen auf der Leiter.",
+      "correct_answer": "Maler"
+    },
+    {
+      "word_id": "nomen_059",
+      "type": "dictation",
+      "correct_answer": "der Maler"
+    },
+    {
+      "word_id": "nomen_060",
+      "type": "select",
+      "sentence_display": "Die ___ malt ein wunderschönes Bild.",
+      "correct_answer": "Malerin"
+    },
+    {
+      "word_id": "nomen_060",
+      "type": "fill_blank",
+      "sentence_display": "Im Atelier arbeiten drei M_________n.",
+      "correct_answer": "Malerinnen"
+    },
+    {
+      "word_id": "nomen_060",
+      "type": "dictation",
+      "correct_answer": "die Malerin"
+    },
+    {
+      "word_id": "nomen_061",
+      "type": "select",
+      "sentence_display": "Ich hänge mein gemaltes ___ an die Wand.",
+      "correct_answer": "Bild"
+    },
+    {
+      "word_id": "nomen_061",
+      "type": "fill_blank",
+      "sentence_display": "Im Museum hängen wertvolle B_____r.",
+      "correct_answer": "Bilder"
+    },
+    {
+      "word_id": "nomen_061",
+      "type": "dictation",
+      "correct_answer": "das Bild"
+    },
+    {
+      "word_id": "nomen_062",
+      "type": "select",
+      "sentence_display": "In der Schule lernen wir ein kurzes ___ auswendig.",
+      "correct_answer": "Gedicht"
+    },
+    {
+      "word_id": "nomen_062",
+      "type": "fill_blank",
+      "sentence_display": "In diesem Buch stehen viele lustige G______e.",
+      "correct_answer": "Gedichte"
+    },
+    {
+      "word_id": "nomen_062",
+      "type": "dictation",
+      "correct_answer": "das Gedicht"
+    },
+    {
+      "word_id": "nomen_063",
+      "type": "select",
+      "sentence_display": "Wir wohnen in einem kleinen ___ mit Garten.",
+      "correct_answer": "Haus"
+    },
+    {
+      "word_id": "nomen_063",
+      "type": "fill_blank",
+      "sentence_display": "In unserer Straße stehen viele bunte H_____r.",
+      "correct_answer": "Häuser"
+    },
+    {
+      "word_id": "nomen_063",
+      "type": "dictation",
+      "correct_answer": "das Haus"
+    },
+    {
+      "word_id": "nomen_064",
+      "type": "select",
+      "sentence_display": "Mein bester ___ heißt Tim und spielt gerne mit mir.",
+      "correct_answer": "Freund"
+    },
+    {
+      "word_id": "nomen_064",
+      "type": "fill_blank",
+      "sentence_display": "Im Kindergarten habe ich viele F_____e.",
+      "correct_answer": "Freunde"
+    },
+    {
+      "word_id": "nomen_064",
+      "type": "dictation",
+      "correct_answer": "der Freund"
+    },
+    {
+      "word_id": "nomen_065",
+      "type": "select",
+      "sentence_display": "Meine ___ und ich gehen zusammen zum Turnen.",
+      "correct_answer": "Freundin"
+    },
+    {
+      "word_id": "nomen_065",
+      "type": "fill_blank",
+      "sentence_display": "Lisa und Marie sind gute F_________n.",
+      "correct_answer": "Freundinnen"
+    },
+    {
+      "word_id": "nomen_065",
+      "type": "dictation",
+      "correct_answer": "die Freundin"
+    },
+    {
+      "word_id": "nomen_066",
+      "type": "select",
+      "sentence_display": "In der Schule sitzt mein ___ direkt neben mir.",
+      "correct_answer": "Sitznachbar"
+    },
+    {
+      "word_id": "nomen_066",
+      "type": "fill_blank",
+      "sentence_display": "Ich verstehe mich gut mit meinen S___________n.",
+      "correct_answer": "Sitznachbarn"
+    },
+    {
+      "word_id": "nomen_066",
+      "type": "dictation",
+      "correct_answer": "der Sitznachbar"
+    },
+    {
+      "word_id": "nomen_067",
+      "type": "select",
+      "sentence_display": "Wir stellen uns alle in einer ___ auf.",
+      "correct_answer": "Zweierreihe"
+    },
+    {
+      "word_id": "nomen_067",
+      "type": "fill_blank",
+      "sentence_display": "Die Kinder gehen in zwei Z__________n zum Bus.",
+      "correct_answer": "Zweierreihen"
+    },
+    {
+      "word_id": "nomen_067",
+      "type": "dictation",
+      "correct_answer": "die Zweierreihe"
+    },
+    {
+      "word_id": "nomen_068",
+      "type": "select",
+      "sentence_display": "Der ___ bringt Geschenke im Winter.",
+      "correct_answer": "Weihnachtsmann"
+    },
+    {
+      "word_id": "nomen_068",
+      "type": "fill_blank",
+      "sentence_display": "Im Kaufhaus arbeiten viele W______________r.",
+      "correct_answer": "Weihnachtsmänner"
+    },
+    {
+      "word_id": "nomen_068",
+      "type": "dictation",
+      "correct_answer": "der Weihnachtsmann"
+    },
+    {
+      "word_id": "nomen_069",
+      "type": "select",
+      "sentence_display": "Damit wir alles gut lernen, machen wir eine ___.",
+      "correct_answer": "Wiederholung"
+    },
+    {
+      "word_id": "nomen_069",
+      "type": "fill_blank",
+      "sentence_display": "Üben ist wichtig, deshalb gibt es viele W___________n.",
+      "correct_answer": "Wiederholungen"
+    },
+    {
+      "word_id": "nomen_069",
+      "type": "dictation",
+      "correct_answer": "die Wiederholung"
+    },
+    {
+      "word_id": "nomen_070",
+      "type": "select",
+      "sentence_display": "Die Schulwoche beginnt jeden ___.",
+      "correct_answer": "Montag"
+    },
+    {
+      "word_id": "nomen_070",
+      "type": "fill_blank",
+      "sentence_display": "Ich freue mich auf die nächsten M_____e.",
+      "correct_answer": "Montage"
+    },
+    {
+      "word_id": "nomen_070",
+      "type": "dictation",
+      "correct_answer": "der Montag"
+    },
+    {
+      "word_id": "nomen_071",
+      "type": "select",
+      "sentence_display": "Der Tag nach Montag heißt ___.",
+      "correct_answer": "Dienstag"
+    },
+    {
+      "word_id": "nomen_071",
+      "type": "fill_blank",
+      "sentence_display": "An den kommenden D________n habe ich Fußballtraining.",
+      "correct_answer": "Dienstage"
+    },
+    {
+      "word_id": "nomen_071",
+      "type": "dictation",
+      "correct_answer": "der Dienstag"
+    },
+    {
+      "word_id": "nomen_072",
+      "type": "select",
+      "sentence_display": "In der Mitte der Woche ist ___.",
+      "correct_answer": "Mittwoch"
+    },
+    {
+      "word_id": "nomen_072",
+      "type": "fill_blank",
+      "sentence_display": "Wir haben an zwei M________n schulfrei.",
+      "correct_answer": "Mittwoche"
+    },
+    {
+      "word_id": "nomen_072",
+      "type": "dictation",
+      "correct_answer": "der Mittwoch"
+    },
+    {
+      "word_id": "nomen_073",
+      "type": "select",
+      "sentence_display": "Der Tag vor Freitag ist der ___.",
+      "correct_answer": "Donnerstag"
+    },
+    {
+      "word_id": "nomen_073",
+      "type": "fill_blank",
+      "sentence_display": "An allen D__________n gehen wir schwimmen.",
+      "correct_answer": "Donnerstage"
+    },
+    {
+      "word_id": "nomen_073",
+      "type": "dictation",
+      "correct_answer": "der Donnerstag"
+    },
+    {
+      "word_id": "nomen_074",
+      "type": "select",
+      "sentence_display": "Nach Donnerstag kommt der ___.",
+      "correct_answer": "Freitag"
+    },
+    {
+      "word_id": "nomen_074",
+      "type": "fill_blank",
+      "sentence_display": "Am F_____g beginnt das Wochenende.",
+      "correct_answer": "Freitag"
+    },
+    {
+      "word_id": "nomen_074",
+      "type": "dictation",
+      "correct_answer": "der Freitag"
+    },
+    {
+      "word_id": "nomen_075",
+      "type": "select",
+      "sentence_display": "Der erste Tag vom Wochenende ist der ___.",
+      "correct_answer": "Samstag"
+    },
+    {
+      "word_id": "nomen_075",
+      "type": "fill_blank",
+      "sentence_display": "Wir gehen an zwei S________n im Monat wandern.",
+      "correct_answer": "Samstage"
+    },
+    {
+      "word_id": "nomen_075",
+      "type": "dictation",
+      "correct_answer": "der Samstag"
+    },
+    {
+      "word_id": "nomen_076",
+      "type": "select",
+      "sentence_display": "Am ___ haben die Geschäfte meistens zu.",
+      "correct_answer": "Sonntag"
+    },
+    {
+      "word_id": "nomen_076",
+      "type": "fill_blank",
+      "sentence_display": "Ich schlafe an allen S________n lange.",
+      "correct_answer": "Sonntage"
+    },
+    {
+      "word_id": "nomen_076",
+      "type": "dictation",
+      "correct_answer": "der Sonntag"
+    },
+    {
+      "word_id": "nomen_077",
+      "type": "select",
+      "sentence_display": "Heute ist ein sehr schöner ___.",
+      "correct_answer": "Tag"
+    },
+    {
+      "word_id": "nomen_077",
+      "type": "fill_blank",
+      "sentence_display": "Eine Woche hat sieben T__e.",
+      "correct_answer": "Tage"
+    },
+    {
+      "word_id": "nomen_077",
+      "type": "dictation",
+      "correct_answer": "der Tag"
+    },
+    {
+      "word_id": "nomen_078",
+      "type": "select",
+      "sentence_display": "Am Himmel scheint die helle ___.",
+      "correct_answer": "Sonne"
+    },
+    {
+      "word_id": "nomen_078",
+      "type": "fill_blank",
+      "sentence_display": "In der Wüste brennen viele S____n heiß.",
+      "correct_answer": "Sonnen"
+    },
+    {
+      "word_id": "nomen_078",
+      "type": "dictation",
+      "correct_answer": "die Sonne"
+    },
+    {
+      "word_id": "nomen_079",
+      "type": "select",
+      "sentence_display": "Morgen machen wir einen ___ in den Zoo.",
+      "correct_answer": "Ausflug"
+    },
+    {
+      "word_id": "nomen_079",
+      "type": "fill_blank",
+      "sentence_display": "In den Ferien machen wir viele A_______e.",
+      "correct_answer": "Ausflüge"
+    },
+    {
+      "word_id": "nomen_079",
+      "type": "dictation",
+      "correct_answer": "der Ausflug"
+    },
+    {
+      "word_id": "nomen_080",
+      "type": "select",
+      "sentence_display": "Ich packe ein bunted ___ für dich aus.",
+      "correct_answer": "Geschenk"
+    },
+    {
+      "word_id": "nomen_080",
+      "type": "fill_blank",
+      "sentence_display": "Unter dem Baum liegen viele G_________e.",
+      "correct_answer": "Geschenke"
+    },
+    {
+      "word_id": "nomen_080",
+      "type": "dictation",
+      "correct_answer": "das Geschenk"
+    },
+    {
+      "word_id": "nomen_081",
+      "type": "select",
+      "sentence_display": "Jeder ___ hat einen Namen.",
+      "correct_answer": "Mensch"
+    },
+    {
+      "word_id": "nomen_081",
+      "type": "fill_blank",
+      "sentence_display": "Auf der Straße laufen viele M______n.",
+      "correct_answer": "Menschen"
+    },
+    {
+      "word_id": "nomen_081",
+      "type": "dictation",
+      "correct_answer": "der Mensch"
+    },
+    {
+      "word_id": "nomen_082",
+      "type": "select",
+      "sentence_display": "Ein ___ hat vier Jahreszeiten.",
+      "correct_answer": "Jahr"
+    },
+    {
+      "word_id": "nomen_082",
+      "type": "fill_blank",
+      "sentence_display": "Ich bin schon sechs J____e alt.",
+      "correct_answer": "Jahre"
+    },
+    {
+      "word_id": "nomen_082",
+      "type": "dictation",
+      "correct_answer": "das Jahr"
+    },
+    {
+      "word_id": "nomen_083",
+      "type": "select",
+      "sentence_display": "Der erste ___ im Jahr ist der Januar.",
+      "correct_answer": "Monat"
+    },
+    {
+      "word_id": "nomen_083",
+      "type": "fill_blank",
+      "sentence_display": "Das Jahr hat zwölf M____e.",
+      "correct_answer": "Monate"
+    },
+    {
+      "word_id": "nomen_083",
+      "type": "dictation",
+      "correct_answer": "der Monat"
+    },
+    {
+      "word_id": "nomen_084",
+      "type": "select",
+      "sentence_display": "Nächste ___ habe ich Ferien.",
+      "correct_answer": "Woche"
+    },
+    {
+      "word_id": "nomen_084",
+      "type": "fill_blank",
+      "sentence_display": "Ein Monat hat vier W____n.",
+      "correct_answer": "Wochen"
+    },
+    {
+      "word_id": "nomen_084",
+      "type": "dictation",
+      "correct_answer": "die Woche"
+    },
+    {
+      "word_id": "nomen_085",
+      "type": "select",
+      "sentence_display": "An meinem ___ feiere ich eine Party.",
+      "correct_answer": "Geburtstag"
+    },
+    {
+      "word_id": "nomen_085",
+      "type": "fill_blank",
+      "sentence_display": "Wir feiern im Jahr viele G__________e.",
+      "correct_answer": "Geburtstage"
+    },
+    {
+      "word_id": "nomen_085",
+      "type": "dictation",
+      "correct_answer": "der Geburtstag"
+    },
+    {
+      "word_id": "nomen_086",
+      "type": "select",
+      "sentence_display": "Wie viel ___ ist es gerade?",
+      "correct_answer": "Uhr"
+    },
+    {
+      "word_id": "nomen_086",
+      "type": "fill_blank",
+      "sentence_display": "An der Wand hängen zwei U___n.",
+      "correct_answer": "Uhren"
+    },
+    {
+      "word_id": "nomen_086",
+      "type": "dictation",
+      "correct_answer": "die Uhr"
+    },
+    {
+      "word_id": "nomen_087",
+      "type": "select",
+      "sentence_display": "Im Winter fällt der weiße ___ vom Himmel.",
+      "correct_answer": "Schnee"
+    },
+    {
+      "word_id": "nomen_087",
+      "type": "fill_blank",
+      "sentence_display": "Wir bauen einen Mann aus S_____e.",
+      "correct_answer": "Schnee"
+    },
+    {
+      "word_id": "nomen_087",
+      "type": "dictation",
+      "correct_answer": "der Schnee"
+    },
+    {
+      "word_id": "nomen_088",
+      "type": "select",
+      "sentence_display": "Die böse ___ fliegt auf ihrem Besen.",
+      "correct_answer": "Hexe"
+    },
+    {
+      "word_id": "nomen_088",
+      "type": "fill_blank",
+      "sentence_display": "Im Märchenbuch gibt es viele H____n.",
+      "correct_answer": "Hexen"
+    },
+    {
+      "word_id": "nomen_088",
+      "type": "dictation",
+      "correct_answer": "die Hexe"
+    },
+    {
+      "word_id": "nomen_089",
+      "type": "select",
+      "sentence_display": "Der ___ trägt eine goldene Krone.",
+      "correct_answer": "König"
+    },
+    {
+      "word_id": "nomen_089",
+      "type": "fill_blank",
+      "sentence_display": "In den Schlössern wohnen mächtige K____e.",
+      "correct_answer": "Könige"
+    },
+    {
+      "word_id": "nomen_089",
+      "type": "dictation",
+      "correct_answer": "der König"
+    }
+  ]
+}

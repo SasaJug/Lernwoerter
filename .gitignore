@@ -1,0 +1,48 @@
+# Gradle
+.gradle/
+.gradletasknamecache
+gradle-app.setting
+
+# Build outputs
+build/
+**/build/
+!**/src/**/build/
+
+# Keep Gradle wrapper
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+misc.xml
+deploymentTargetDropDown.xml
+render.experimental.xml
+
+# Local configuration (SDK path, etc.)
+local.properties
+
+# Android build artifacts
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+output-metadata.json
+captures/
+
+# Logs and OS
+*.log
+
+# Keystore files
+*.jks
+*.keystore
+
+# Eclipse (if ever used)
+.project
+.classpath
+
+# Google Services (e.g. Firebase)
+google-services.json
+
+# Profiling
+*.hprof

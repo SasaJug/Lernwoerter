@@ -1,0 +1,904 @@
+{
+  "words": [
+    {
+      "id": "verb_001",
+      "word": "einhalten",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "halte ein",
+          "du": "hältst ein",
+          "er_sie_es": "hält ein",
+          "wir": "halten ein",
+          "ihr": "haltet ein",
+          "sie_Sie": "halten ein"
+        },
+        "praeteritum_ich": "hielt ein",
+        "partizip_II": "eingehalten",
+        "futur_I_ich": "werde einhalten"
+      }
+    },
+    {
+      "id": "verb_002",
+      "word": "zuhören",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "höre zu",
+          "du": "hörst zu",
+          "er_sie_es": "hört zu",
+          "wir": "hören zu",
+          "ihr": "hört zu",
+          "sie_Sie": "hören zu"
+        },
+        "praeteritum_ich": "hörte zu",
+        "partizip_II": "zugehört",
+        "futur_I_ich": "werde zuhören"
+      }
+    },
+    {
+      "id": "verb_003",
+      "word": "sein",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "bin",
+          "du": "bist",
+          "er_sie_es": "ist",
+          "wir": "sind",
+          "ihr": "seid",
+          "sie_Sie": "sind"
+        },
+        "praeteritum_ich": "war",
+        "partizip_II": "gewesen",
+        "futur_I_ich": "werde sein"
+      }
+    },
+    {
+      "id": "verb_004",
+      "word": "zuschauen",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "schaue zu",
+          "du": "schaust zu",
+          "er_sie_es": "schaut zu",
+          "wir": "schauen zu",
+          "ihr": "schaut zu",
+          "sie_Sie": "schauen zu"
+        },
+        "praeteritum_ich": "schaute zu",
+        "partizip_II": "zugeschaut",
+        "futur_I_ich": "werde zuschauen"
+      }
+    },
+    {
+      "id": "verb_005",
+      "word": "ausreden lassen",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "lasse ausreden",
+          "du": "lässt ausreden",
+          "er_sie_es": "lässt ausreden",
+          "wir": "lassen ausreden",
+          "ihr": "lasst ausreden",
+          "sie_Sie": "lassen ausreden"
+        },
+        "praeteritum_ich": "ließ ausreden",
+        "partizip_II": "ausreden lassen",
+        "futur_I_ich": "werde ausreden lassen"
+      }
+    },
+    {
+      "id": "verb_006",
+      "word": "aufzeigen",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "zeige auf",
+          "du": "zeigst auf",
+          "er_sie_es": "zeigt auf",
+          "wir": "zeigen auf",
+          "ihr": "zeigt auf",
+          "sie_Sie": "zeigen auf"
+        },
+        "praeteritum_ich": "zeigte auf",
+        "partizip_II": "aufgezeigt",
+        "futur_I_ich": "werde aufzeigen"
+      }
+    },
+    {
+      "id": "verb_007",
+      "word": "warten",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "warte",
+          "du": "wartest",
+          "er_sie_es": "wartet",
+          "wir": "warten",
+          "ihr": "wartet",
+          "sie_Sie": "warten"
+        },
+        "praeteritum_ich": "wartete",
+        "partizip_II": "gewartet",
+        "futur_I_ich": "werde warten"
+      }
+    },
+    {
+      "id": "verb_008",
+      "word": "reden",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "rede",
+          "du": "redest",
+          "er_sie_es": "redet",
+          "wir": "reden",
+          "ihr": "redet",
+          "sie_Sie": "reden"
+        },
+        "praeteritum_ich": "redete",
+        "partizip_II": "geredet",
+        "futur_I_ich": "werde reden"
+      }
+    },
+    {
+      "id": "verb_009",
+      "word": "halten",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "halte",
+          "du": "hältst",
+          "er_sie_es": "hält",
+          "wir": "halten",
+          "ihr": "haltet",
+          "sie_Sie": "halten"
+        },
+        "praeteritum_ich": "hielt",
+        "partizip_II": "gehalten",
+        "futur_I_ich": "werde halten"
+      }
+    },
+    {
+      "id": "verb_010",
+      "word": "auslachen",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "lache aus",
+          "du": "lachst aus",
+          "er_sie_es": "lacht aus",
+          "wir": "lachen aus",
+          "ihr": "lacht aus",
+          "sie_Sie": "lachen aus"
+        },
+        "praeteritum_ich": "lachte aus",
+        "partizip_II": "ausgelacht",
+        "futur_I_ich": "werde auslachen"
+      }
+    },
+    {
+      "id": "verb_011",
+      "word": "heißen",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "heiße",
+          "du": "heißt",
+          "er_sie_es": "heißt",
+          "wir": "heißen",
+          "ihr": "heißt",
+          "sie_Sie": "heißen"
+        },
+        "praeteritum_ich": "hieß",
+        "partizip_II": "geheißen",
+        "futur_I_ich": "werde heißen"
+      }
+    },
+    {
+      "id": "verb_012",
+      "word": "lieben",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "liebe",
+          "du": "liebst",
+          "er_sie_es": "liebt",
+          "wir": "lieben",
+          "ihr": "liebt",
+          "sie_Sie": "lieben"
+        },
+        "praeteritum_ich": "liebte",
+        "partizip_II": "geliebt",
+        "futur_I_ich": "werde lieben"
+      }
+    },
+    {
+      "id": "verb_013",
+      "word": "fahren",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "fahre",
+          "du": "fährst",
+          "er_sie_es": "fährt",
+          "wir": "fahren",
+          "ihr": "fahrt",
+          "sie_Sie": "fahren"
+        },
+        "praeteritum_ich": "fuhr",
+        "partizip_II": "gefahren",
+        "futur_I_ich": "werde fahren"
+      }
+    },
+    {
+      "id": "verb_014",
+      "word": "bellen",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "belle",
+          "du": "bellst",
+          "er_sie_es": "bellt",
+          "wir": "bellen",
+          "ihr": "bellt",
+          "sie_Sie": "bellen"
+        },
+        "praeteritum_ich": "bellte",
+        "partizip_II": "gebellt",
+        "futur_I_ich": "werde bellen"
+      }
+    },
+    {
+      "id": "verb_015",
+      "word": "fressen",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "fresse",
+          "du": "frisst",
+          "er_sie_es": "frisst",
+          "wir": "fressen",
+          "ihr": "fresst",
+          "sie_Sie": "fressen"
+        },
+        "praeteritum_ich": "fraß",
+        "partizip_II": "gefressen",
+        "futur_I_ich": "werde fressen"
+      }
+    },
+    {
+      "id": "verb_016",
+      "word": "laufen",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "laufe",
+          "du": "läufst",
+          "er_sie_es": "läuft",
+          "wir": "laufen",
+          "ihr": "lauft",
+          "sie_Sie": "laufen"
+        },
+        "praeteritum_ich": "lief",
+        "partizip_II": "gelaufen",
+        "futur_I_ich": "werde laufen"
+      }
+    },
+    {
+      "id": "verb_017",
+      "word": "liegen",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "liege",
+          "du": "liegst",
+          "er_sie_es": "liegt",
+          "wir": "liegen",
+          "ihr": "liegt",
+          "sie_Sie": "liegen"
+        },
+        "praeteritum_ich": "lag",
+        "partizip_II": "gelegen",
+        "futur_I_ich": "werde liegen"
+      }
+    },
+    {
+      "id": "verb_018",
+      "word": "nehmen",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "nehme",
+          "du": "nimmst",
+          "er_sie_es": "nimmt",
+          "wir": "nehmen",
+          "ihr": "nehmt",
+          "sie_Sie": "nehmen"
+        },
+        "praeteritum_ich": "nahm",
+        "partizip_II": "genommen",
+        "futur_I_ich": "werde nehmen"
+      }
+    },
+    {
+      "id": "verb_019",
+      "word": "gehen",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "gehe",
+          "du": "gehst",
+          "er_sie_es": "geht",
+          "wir": "gehen",
+          "ihr": "geht",
+          "sie_Sie": "gehen"
+        },
+        "praeteritum_ich": "ging",
+        "partizip_II": "gegangen",
+        "futur_I_ich": "werde gehen"
+      }
+    },
+    {
+      "id": "verb_020",
+      "word": "kaufen",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "kaufe",
+          "du": "kaufst",
+          "er_sie_es": "kauft",
+          "wir": "kaufen",
+          "ihr": "kauft",
+          "sie_Sie": "kaufen"
+        },
+        "praeteritum_ich": "kaufte",
+        "partizip_II": "gekauft",
+        "futur_I_ich": "werde kaufen"
+      }
+    },
+    {
+      "id": "verb_021",
+      "word": "essen",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "esse",
+          "du": "isst",
+          "er_sie_es": "isst",
+          "wir": "essen",
+          "ihr": "esst",
+          "sie_Sie": "essen"
+        },
+        "praeteritum_ich": "aß",
+        "partizip_II": "gegessen",
+        "futur_I_ich": "werde essen"
+      }
+    },
+    {
+      "id": "verb_022",
+      "word": "kochen",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "koche",
+          "du": "kochst",
+          "er_sie_es": "kocht",
+          "wir": "kochen",
+          "ihr": "kocht",
+          "sie_Sie": "kochen"
+        },
+        "praeteritum_ich": "kochte",
+        "partizip_II": "gekocht",
+        "futur_I_ich": "werde kochen"
+      }
+    },
+    {
+      "id": "verb_023",
+      "word": "trinken",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "trinke",
+          "du": "trinkst",
+          "er_sie_es": "trinkt",
+          "wir": "trinken",
+          "ihr": "trinkt",
+          "sie_Sie": "trinken"
+        },
+        "praeteritum_ich": "trank",
+        "partizip_II": "getrunken",
+        "futur_I_ich": "werde trinken"
+      }
+    },
+    {
+      "id": "verb_024",
+      "word": "geben",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "gebe",
+          "du": "gibst",
+          "er_sie_es": "gibt",
+          "wir": "geben",
+          "ihr": "gebt",
+          "sie_Sie": "geben"
+        },
+        "praeteritum_ich": "gab",
+        "partizip_II": "gegeben",
+        "futur_I_ich": "werde geben"
+      }
+    },
+    {
+      "id": "verb_025",
+      "word": "lesen",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "lese",
+          "du": "liest",
+          "er_sie_es": "liest",
+          "wir": "lesen",
+          "ihr": "lest",
+          "sie_Sie": "lesen"
+        },
+        "praeteritum_ich": "las",
+        "partizip_II": "gelesen",
+        "futur_I_ich": "werde lesen"
+      }
+    },
+    {
+      "id": "verb_026",
+      "word": "schreiben",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "schreibe",
+          "du": "schreibst",
+          "er_sie_es": "schreibt",
+          "wir": "schreiben",
+          "ihr": "schreibt",
+          "sie_Sie": "schreiben"
+        },
+        "praeteritum_ich": "schrieb",
+        "partizip_II": "geschrieben",
+        "futur_I_ich": "werde schreiben"
+      }
+    },
+    {
+      "id": "verb_027",
+      "word": "können",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "kann",
+          "du": "kannst",
+          "er_sie_es": "kann",
+          "wir": "können",
+          "ihr": "könnt",
+          "sie_Sie": "können"
+        },
+        "praeteritum_ich": "konnte",
+        "partizip_II": "gekonnt",
+        "futur_I_ich": "werde können"
+      }
+    },
+    {
+      "id": "verb_028",
+      "word": "gefallen",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "gefalle",
+          "du": "gefällst",
+          "er_sie_es": "gefällt",
+          "wir": "gefallen",
+          "ihr": "gefallt",
+          "sie_Sie": "gefallen"
+        },
+        "praeteritum_ich": "gefiel",
+        "partizip_II": "gefallen",
+        "futur_I_ich": "werde gefallen"
+      }
+    },
+    {
+      "id": "verb_029",
+      "word": "malen",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "male",
+          "du": "malst",
+          "er_sie_es": "malt",
+          "wir": "malen",
+          "ihr": "malt",
+          "sie_Sie": "malen"
+        },
+        "praeteritum_ich": "malte",
+        "partizip_II": "gemalt",
+        "futur_I_ich": "werde malen"
+      }
+    },
+    {
+      "id": "verb_030",
+      "word": "singen",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "singe",
+          "du": "singst",
+          "er_sie_es": "singt",
+          "wir": "singen",
+          "ihr": "singt",
+          "sie_Sie": "singen"
+        },
+        "praeteritum_ich": "sang",
+        "partizip_II": "gesungen",
+        "futur_I_ich": "werde singen"
+      }
+    },
+    {
+      "id": "verb_031",
+      "word": "tanzen",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "tanze",
+          "du": "tanzt",
+          "er_sie_es": "tanzt",
+          "wir": "tanzen",
+          "ihr": "tanzt",
+          "sie_Sie": "tanzen"
+        },
+        "praeteritum_ich": "tanzte",
+        "partizip_II": "getanzt",
+        "futur_I_ich": "werde tanzen"
+      }
+    },
+    {
+      "id": "verb_032",
+      "word": "tragen",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "trage",
+          "du": "trägst",
+          "er_sie_es": "trägt",
+          "wir": "tragen",
+          "ihr": "tragt",
+          "sie_Sie": "tragen"
+        },
+        "praeteritum_ich": "trug",
+        "partizip_II": "getragen",
+        "futur_I_ich": "werde tragen"
+      }
+    },
+    {
+      "id": "verb_033",
+      "word": "arbeiten",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "arbeite",
+          "du": "arbeitest",
+          "er_sie_es": "arbeitet",
+          "wir": "arbeiten",
+          "ihr": "arbeitet",
+          "sie_Sie": "arbeiten"
+        },
+        "praeteritum_ich": "arbeitete",
+        "partizip_II": "gearbeitet",
+        "futur_I_ich": "werde arbeiten"
+      }
+    },
+    {
+      "id": "verb_034",
+      "word": "bauen",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "baue",
+          "du": "baust",
+          "er_sie_es": "baut",
+          "wir": "bauen",
+          "ihr": "baut",
+          "sie_Sie": "bauen"
+        },
+        "praeteritum_ich": "baute",
+        "partizip_II": "gebaut",
+        "futur_I_ich": "werde bauen"
+      }
+    },
+    {
+      "id": "verb_035",
+      "word": "rufen",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "rufe",
+          "du": "rufst",
+          "er_sie_es": "ruft",
+          "wir": "rufen",
+          "ihr": "ruft",
+          "sie_Sie": "rufen"
+        },
+        "praeteritum_ich": "rief",
+        "partizip_II": "gerufen",
+        "futur_I_ich": "werde rufen"
+      }
+    },
+    {
+      "id": "verb_036",
+      "word": "sollen",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "soll",
+          "du": "sollst",
+          "er_sie_es": "soll",
+          "wir": "sollen",
+          "ihr": "sollt",
+          "sie_Sie": "sollen"
+        },
+        "praeteritum_ich": "sollte",
+        "partizip_II": "gesollt",
+        "futur_I_ich": "werde sollen"
+      }
+    },
+    {
+      "id": "verb_037",
+      "word": "dürfen",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "darf",
+          "du": "darfst",
+          "er_sie_es": "darf",
+          "wir": "dürfen",
+          "ihr": "dürft",
+          "sie_Sie": "dürfen"
+        },
+        "praeteritum_ich": "durfte",
+        "partizip_II": "gedurft",
+        "futur_I_ich": "werde dürfen"
+      }
+    },
+    {
+      "id": "verb_038",
+      "word": "bedanken",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "bedanke",
+          "du": "bedankst",
+          "er_sie_es": "bedankt",
+          "wir": "bedanken",
+          "ihr": "bedankt",
+          "sie_Sie": "bedanken"
+        },
+        "praeteritum_ich": "bedankte",
+        "partizip_II": "bedankt",
+        "futur_I_ich": "werde bedanken"
+      }
+    },
+    {
+      "id": "verb_039",
+      "word": "bitten",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "bitte",
+          "du": "bittest",
+          "er_sie_es": "bittet",
+          "wir": "bitten",
+          "ihr": "bittet",
+          "sie_Sie": "bitten"
+        },
+        "praeteritum_ich": "bat",
+        "partizip_II": "gebeten",
+        "futur_I_ich": "werde bitten"
+      }
+    },
+    {
+      "id": "verb_040",
+      "word": "helfen",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "helfe",
+          "du": "hilfst",
+          "er_sie_es": "hilft",
+          "wir": "helfen",
+          "ihr": "helft",
+          "sie_Sie": "helfen"
+        },
+        "praeteritum_ich": "half",
+        "partizip_II": "geholfen",
+        "futur_I_ich": "werde helfen"
+      }
+    },
+    {
+      "id": "verb_041",
+      "word": "wollen",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "will",
+          "du": "willst",
+          "er_sie_es": "will",
+          "wir": "wollen",
+          "ihr": "wollt",
+          "sie_Sie": "wollen"
+        },
+        "praeteritum_ich": "wollte",
+        "partizip_II": "gewollt",
+        "futur_I_ich": "werde wollen"
+      }
+    },
+    {
+      "id": "verb_042",
+      "word": "mitspielen",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "spiele mit",
+          "du": "spielst mit",
+          "er_sie_es": "spielt mit",
+          "wir": "spielen mit",
+          "ihr": "spielt mit",
+          "sie_Sie": "spielen mit"
+        },
+        "praeteritum_ich": "spielte mit",
+        "partizip_II": "mitgespielt",
+        "futur_I_ich": "werde mitspielen"
+      }
+    },
+    {
+      "id": "verb_043",
+      "word": "machen",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "mache",
+          "du": "machst",
+          "er_sie_es": "macht",
+          "wir": "machen",
+          "ihr": "macht",
+          "sie_Sie": "machen"
+        },
+        "praeteritum_ich": "machte",
+        "partizip_II": "gemacht",
+        "futur_I_ich": "werde machen"
+      }
+    },
+    {
+      "id": "verb_044",
+      "word": "bekommen",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "bekomme",
+          "du": "bekommst",
+          "er_sie_es": "bekommt",
+          "wir": "bekommen",
+          "ihr": "bekommt",
+          "sie_Sie": "bekommen"
+        },
+        "praeteritum_ich": "bekam",
+        "partizip_II": "bekommen",
+        "futur_I_ich": "werde bekommen"
+      }
+    },
+    {
+      "id": "verb_045",
+      "word": "scheinen",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "scheine",
+          "du": "scheinst",
+          "er_sie_es": "scheint",
+          "wir": "scheinen",
+          "ihr": "scheint",
+          "sie_Sie": "scheinen"
+        },
+        "praeteritum_ich": "schien",
+        "partizip_II": "geschienen",
+        "futur_I_ich": "werde scheinen"
+      }
+    },
+    {
+      "id": "verb_046",
+      "word": "feiern",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "feiere",
+          "du": "feierst",
+          "er_sie_es": "feiert",
+          "wir": "feiern",
+          "ihr": "feiert",
+          "sie_Sie": "feiern"
+        },
+        "praeteritum_ich": "feierte",
+        "partizip_II": "gefeiert",
+        "futur_I_ich": "werde feiern"
+      }
+    },
+    {
+      "id": "verb_047",
+      "word": "planen",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "plane",
+          "du": "planst",
+          "er_sie_es": "plant",
+          "wir": "planen",
+          "ihr": "plant",
+          "sie_Sie": "planen"
+        },
+        "praeteritum_ich": "plante",
+        "partizip_II": "geplant",
+        "futur_I_ich": "werde planen"
+      }
+    },
+    {
+      "id": "verb_048",
+      "word": "rodeln",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "rodele",
+          "du": "rodelst",
+          "er_sie_es": "rodelt",
+          "wir": "rodeln",
+          "ihr": "rodelt",
+          "sie_Sie": "rodeln"
+        },
+        "praeteritum_ich": "rodelte",
+        "partizip_II": "gerodelt",
+        "futur_I_ich": "werde rodeln"
+      }
+    },
+    {
+      "id": "verb_049",
+      "word": "anziehen",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "ziehe an",
+          "du": "ziehst an",
+          "er_sie_es": "zieht an",
+          "wir": "ziehen an",
+          "ihr": "zieht an",
+          "sie_Sie": "ziehen an"
+        },
+        "praeteritum_ich": "zog an",
+        "partizip_II": "angezogen",
+        "futur_I_ich": "werde anziehen"
+      }
+    },
+    {
+      "id": "verb_050",
+      "word": "verkleiden",
+      "category": "VERB",
+      "tenses": {
+        "praesens": {
+          "ich": "verkleide",
+          "du": "verkleidest",
+          "er_sie_es": "verkleidet",
+          "wir": "verkleiden",
+          "ihr": "verkleidet",
+          "sie_Sie": "verkleiden"
+        },
+        "praeteritum_ich": "verkleidete",
+        "partizip_II": "verkleidet",
+        "futur_I_ich": "werde verkleiden"
+      }
+    }
+  ]
+}

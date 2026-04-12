@@ -1,0 +1,125 @@
+{
+  "words": [
+    {
+      "id": "noun_001",
+      "word": "Hund",
+      "category": "NOUN",
+      "article": "der",
+      "plural": "Hunde"
+    },
+    {
+      "id": "noun_002",
+      "word": "Katze",
+      "category": "NOUN",
+      "article": "die",
+      "plural": "Katzen"
+    },
+    {
+      "id": "noun_003",
+      "word": "Haus",
+      "category": "NOUN",
+      "article": "das",
+      "plural": "Häuser"
+    },
+    {
+      "id": "noun_004",
+      "word": "Buch",
+      "category": "NOUN",
+      "article": "das",
+      "plural": "Bücher"
+    },
+    {
+      "id": "noun_005",
+      "word": "Mädchen",
+      "category": "NOUN",
+      "article": "das",
+      "plural": "Mädchen"
+    },
+    {
+      "id": "verb_001",
+      "word": "gehen",
+      "category": "VERB",
+      "tenses": {
+        "praesens": "gehe",
+        "praeteritum": "ging",
+        "futurI": "werde gehen"
+      }
+    },
+    {
+      "id": "verb_002",
+      "word": "kommen",
+      "category": "VERB",
+      "tenses": {
+        "praesens": "komme",
+        "praeteritum": "kam",
+        "futurI": "werde kommen"
+      }
+    },
+    {
+      "id": "verb_003",
+      "word": "sehen",
+      "category": "VERB",
+      "tenses": {
+        "praesens": "sehe",
+        "praeteritum": "sah",
+        "futurI": "werde sehen"
+      }
+    },
+    {
+      "id": "verb_004",
+      "word": "machen",
+      "category": "VERB",
+      "tenses": {
+        "praesens": "mache",
+        "praeteritum": "machte",
+        "futurI": "werde machen"
+      }
+    },
+    {
+      "id": "verb_005",
+      "word": "sein",
+      "category": "VERB",
+      "tenses": {
+        "praesens": "bin",
+        "praeteritum": "war",
+        "futurI": "werde sein"
+      }
+    },
+    {
+      "id": "sonstiges_001",
+      "word": "gut",
+      "category": "SONSTIGES",
+      "usage": "Das ist gut."
+    },
+    {
+      "id": "sonstiges_002",
+      "word": "schlecht",
+      "category": "SONSTIGES",
+      "usage": "Das ist schlecht."
+    },
+    {
+      "id": "sonstiges_003",
+      "word": "groß",
+      "category": "SONSTIGES",
+      "usage": "Das Haus ist groß."
+    },
+    {
+      "id": "sonstiges_004",
+      "word": "klein",
+      "category": "SONSTIGES",
+      "usage": "Das Kind ist klein."
+    },
+    {
+      "id": "sonstiges_005",
+      "word": "schnell",
+      "category": "SONSTIGES",
+      "usage": "Der Hund läuft schnell."
+    }
+  ]
+}
+
+
+
+
+
+
